@@ -12,13 +12,13 @@ FORM 10-K
 
 (Mark One)
 
-- [x] ☒ ANNUAL REPORT PURSUANT TO SECTION 13 OR 15(d) OF THE SECURITIES EXCHANGE ACT OF 1934
+- [X]  ☒ ANNUAL REPORT PURSUANT TO SECTION 13 OR 15(d) OF THE SECURITIES EXCHANGE ACT OF 1934
 
 For the fiscal year ended December 31, 2023
 
 or
 
-- [ ] ☐ TRANSITION REPORT PURSUANT TO SECTION 13 OR 15(d) OF THE SECURITIES EXCHANGE ACT OF 1934
+- [ ]  ☐ TRANSITION REPORT PURSUANT TO SECTION 13 OR 15(d) OF THE SECURITIES EXCHANGE ACT OF 1934
 
 For the transition period from            to             .
 
@@ -62,15 +62,13 @@ None
 
 Indicate by check mark if the registrant is a well-known seasoned issuer, as defined in Rule 405 of the Securities Act.    Yes
 
-- [x] ☒
-
-- [ ] No ☐
+- [X]  ☒
+- [ ]  No ☐
 
 Indicate by check mark if the registrant is not required to file reports pursuant to Section 13 or Section 15(d) of the Exchange Act.    Yes
 
-- [ ] ☐
-
-- [x] No ☒
+- [ ]  ☐
+- [X]  No ☒
 
 Indicate by check mark whether the registrant (1) has filed all reports required to be filed by Section 13 or 15(d) of the Securities Exchange Act of 1934 during the preceding 12 months (or for such shorter period that the registrant was required to file such reports), and (2) has been subject to such filing requirements for the past 90 days.    Yes ☒ No ☐
 
@@ -78,15 +76,11 @@ Indicate by check mark whether the registrant has submitted electronically every
 
 Indicate by check mark whether the registrant is a large accelerated filer, an accelerated filer, a non-accelerated filer, a smaller reporting company, or an emerging growth company. See the definitions of 'large accelerated filer,' 'accelerated filer,' 'smaller reporting company,' and 'emerging growth company' in Rule 12b-2 of the Exchange Act.
 
-- [x] Large accelerated filer ☒
-
-- [ ] Accelerated filer ☐
-
-- [ ] Non-accelerated filer ☐
-
-- [ ] Smaller reporting company ☐
-
-- [ ] Emerging growth company ☐
+- [X]  Large accelerated filer ☒
+- [ ]  Accelerated filer ☐
+- [ ]  Non-accelerated filer ☐
+- [ ]  Smaller reporting company ☐
+- [ ]  Emerging growth company ☐
 
 If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐
 
@@ -98,9 +92,8 @@ Indicate by check mark whether any of those error corrections are restatements t
 
 Indicate by check mark whether the registrant is a shell company (as defined in Rule 12b-2 of the Exchange Act).    Yes
 
-- [ ] ☐
-
-- [x] No ☒
+- [ ]  ☐
+- [X]  No ☒
 
 Aggregate market value of voting stock held by non-affiliates of the registrant as of June 30, 2023
 
@@ -128,8 +121,9 @@ The information required by Part III of this Report, to the extent not set forth
 
 ## INDEX
 
+
 |            |                                                                                                                  | Page     |
-|------------|------------------------------------------------------------------------------------------------------------------|----------|
+| ------------ | ------------------------------------------------------------------------------------------------------------------ | ---------- |
 | PART I     | PART I                                                                                                           | PART I   |
 | Item 1.    | Business                                                                                                         | 3        |
 | Item 1A.   | Risk Factors                                                                                                     | 6        |
@@ -229,15 +223,16 @@ The following tables set forth certain information regarding our Executive Offic
 
 ## Information About Our Executive Officers
 
-| Name                  |   Age | Position                                                               |
-|-----------------------|-------|------------------------------------------------------------------------|
-| Jeffrey P. Bezos      |    60 | Executive Chair                                                        |
-| Andrew R. Jassy       |    56 | President and Chief Executive Officer                                  |
-| Douglas J. Herrington |    57 | CEO Worldwide Amazon Stores                                            |
-| Brian T. Olsavsky     |    60 | Senior Vice President and Chief Financial Officer                      |
-| Shelley L. Reynolds   |    59 | Vice President, Worldwide Controller, and Principal Accounting Officer |
-| Adam N. Selipsky      |    57 | CEO Amazon Web Services                                                |
-| David A. Zapolsky     |    60 | Senior Vice President, Global Public Policy and General Counsel        |
+
+| Name                  | Age | Position                                                               |
+| ----------------------- | ----- | ------------------------------------------------------------------------ |
+| Jeffrey P. Bezos      | 60  | Executive Chair                                                        |
+| Andrew R. Jassy       | 56  | President and Chief Executive Officer                                  |
+| Douglas J. Herrington | 57  | CEO Worldwide Amazon Stores                                            |
+| Brian T. Olsavsky     | 60  | Senior Vice President and Chief Financial Officer                      |
+| Shelley L. Reynolds   | 59  | Vice President, Worldwide Controller, and Principal Accounting Officer |
+| Adam N. Selipsky      | 57  | CEO Amazon Web Services                                                |
+| David A. Zapolsky     | 60  | Senior Vice President, Global Public Policy and General Counsel        |
 
 Jeffrey P. Bezos. Mr. Bezos founded Amazon.com in 1994 and has served as Executive Chair since July 2021. He has served as Chair of the Board since 1994 and served as Chief Executive Officer from May 1996 until July 2021, and as President from 1994 until June 1999 and again from October 2000 to July 2021.
 
@@ -257,20 +252,21 @@ David A. Zapolsky. Mr. Zapolsky has served as Senior Vice President, Global Publ
 
 ## Board of Directors
 
-| Name                   |   Age | Position                                                     |
-|------------------------|-------|--------------------------------------------------------------|
-| Jeffrey P. Bezos       |    60 | Executive Chair                                              |
-| Andrew R. Jassy        |    56 | President and Chief Executive Officer                        |
-| Keith B. Alexander     |    72 | Chair of IronNet, Inc.                                       |
-| Edith W. Cooper        |    62 | Former Executive Vice President, Goldman Sachs Group, Inc.   |
-| Jamie S. Gorelick      |    73 | Partner, Wilmer Cutler Pickering Hale and Dorr LLP           |
-| Daniel P. Huttenlocher |    65 | Dean, MIT Schwarzman College of Computing                    |
-| Judith A. McGrath      |    71 | Former Chair and CEO, MTV Networks                           |
-| Indra K. Nooyi         |    68 | Former Chair and CEO, PepsiCo, Inc.                          |
-| Jonathan J. Rubinstein |    67 | Former co-CEO, Bridgewater Associates, LP                    |
-| Brad D. Smith          |    59 | President, Marshall University                               |
-| Patricia Q. Stonesifer |    67 | Former President and Chief Executive Officer, Martha's Table |
-| Wendell P. Weeks       |    64 | Chairman and CEO, Corning Incorporated                       |
+
+| Name                   | Age | Position                                                     |
+| ------------------------ | ----- | -------------------------------------------------------------- |
+| Jeffrey P. Bezos       | 60  | Executive Chair                                              |
+| Andrew R. Jassy        | 56  | President and Chief Executive Officer                        |
+| Keith B. Alexander     | 72  | Chair of IronNet, Inc.                                       |
+| Edith W. Cooper        | 62  | Former Executive Vice President, Goldman Sachs Group, Inc.   |
+| Jamie S. Gorelick      | 73  | Partner, Wilmer Cutler Pickering Hale and Dorr LLP           |
+| Daniel P. Huttenlocher | 65  | Dean, MIT Schwarzman College of Computing                    |
+| Judith A. McGrath      | 71  | Former Chair and CEO, MTV Networks                           |
+| Indra K. Nooyi         | 68  | Former Chair and CEO, PepsiCo, Inc.                          |
+| Jonathan J. Rubinstein | 67  | Former co-CEO, Bridgewater Associates, LP                    |
+| Brad D. Smith          | 59  | President, Marshall University                               |
+| Patricia Q. Stonesifer | 67  | Former President and Chief Executive Officer, Martha's Table |
+| Wendell P. Weeks       | 64  | Chairman and CEO, Corning Incorporated                       |
 
 ## Item 1A. Risk Factors
 
@@ -546,15 +542,16 @@ Our chief security officer, who has extensive cybersecurity knowledge and skills
 
 As of December 31, 2023, we operated the following facilities (in thousands):
 
-| Description of Use                   |   Leased Square Footage (1) | Owned Square Footage   | Location      |
-|--------------------------------------|-----------------------------|------------------------|---------------|
-| Office space                         |                      29,655 | 9,222                  | North America |
-| Office space                         |                      24,528 | 1,802                  | International |
-| Physical stores (2)                  |                      22,871 | 707                    | North America |
-| Physical stores (2)                  |                         255 | -                      | International |
-| Fulfillment, data centers, and other |                     413,017 | 25,630                 | North America |
-| Fulfillment, data centers, and other |                     173,765 | 14,802                 | International |
-| Total                                |                     664,091 | 52,163                 |               |
+
+| Description of Use                   | Leased Square Footage (1) | Owned Square Footage | Location      |
+| -------------------------------------- | --------------------------- | ---------------------- | --------------- |
+| Office space                         | 29,655                    | 9,222                | North America |
+| Office space                         | 24,528                    | 1,802                | International |
+| Physical stores (2)                  | 22,871                    | 707                  | North America |
+| Physical stores (2)                  | 255                       | -                    | International |
+| Fulfillment, data centers, and other | 413,017                   | 25,630               | North America |
+| Fulfillment, data centers, and other | 173,765                   | 14,802               | International |
+| Total                                | 664,091                   | 52,163               |               |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -562,12 +559,13 @@ As of December 31, 2023, we operated the following facilities (in thousands):
 
 (2) This includes 600 North America and 28 International stores as of December 31, 2023.
 
-| Segment       |   Leased Square Footage (1) |   Owned Square Footage (1) |
-|---------------|-----------------------------|----------------------------|
-| North America |                     424,145 |                     15,438 |
-| International |                     165,329 |                      7,931 |
-| AWS           |                      20,434 |                     17,770 |
-| Total         |                     609,908 |                     41,139 |
+
+| Segment       | Leased Square Footage (1) | Owned Square Footage (1) |
+| --------------- | --------------------------- | -------------------------- |
+| North America | 424,145                   | 15,438                   |
+| International | 165,329                   | 7,931                    |
+| AWS           | 20,434                    | 17,770                   |
+| Total         | 609,908                   | 41,139                   |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -663,13 +661,14 @@ We are also currently subject to tax controversies in various jurisdictions, and
 
 Cash flow information is as follows (in millions):
 
-|                             | Year Ended December 31,   | Year Ended December 31,   |
-|-----------------------------|---------------------------|---------------------------|
-|                             | 2022                      | 2023                      |
-| Cash provided by (used in): |                           |                           |
-| Operating activities        | $ 46,752                  | $ 84,946                  |
-| Investing activities        | (37,601)                  | (49,833)                  |
-| Financing activities        | 9,718                     | (15,879)                  |
+
+|                             | Year Ended December 31,              | Year Ended December 31, |
+| ----------------------------- | -------------------------------------- | ------------------------- |
+|                             | 2022                                 | 2023                    |
+| Cash provided by (used in): |                                      |                         |
+| Operating activities        | $ 46,752                  | $ 84,946 |                         |
+| Investing activities        | (37,601)                             | (49,833)                |
+| Financing activities        | 9,718                                | (15,879)                |
 
 Our principal sources of liquidity are cash flows generated from operations and our cash, cash equivalents, and marketable securities balances, which, at fair value, were $70.0 billion and $86.8 billion as of December 31, 2022 and 2023. Amounts held in foreign currencies were $18.3 billion and $23.5 billion as of December 31, 2022 and 2023. Our foreign currency balances include British Pounds, Canadian Dollars, Euros, Indian Rupees, and Japanese Yen.
 
@@ -707,29 +706,30 @@ Macroeconomic factors, including inflation, increased interest rates, significan
 
 Net sales include product and service sales. Product sales represent revenue from the sale of products and related shipping fees and digital media content where we record revenue gross. Service sales primarily represent third-party seller fees, which includes commissions and any related fulfillment and shipping fees, AWS sales, advertising services, Amazon Prime membership fees, and certain digital media content subscriptions. Net sales information is as follows (in millions):
 
-|                                                                                   | Year Ended December 31,   | Year Ended December 31,   |
-|-----------------------------------------------------------------------------------|---------------------------|---------------------------|
-|                                                                                   | 2022                      | 2023                      |
-| Net Sales:                                                                        |                           |                           |
-| North America                                                                     | $ 315,880                 | $ 352,828                 |
-| International                                                                     | 118,007                   | 131,200                   |
-| AWS                                                                               | 80,096                    | 90,757                    |
-| Consolidated                                                                      | $ 513,983                 | $ 574,785                 |
-| Year-over-year Percentage Growth (Decline):                                       |                           |                           |
-| North America                                                                     | 13 %                      | 12 %                      |
-| International                                                                     | (8)                       | 11                        |
-| AWS                                                                               | 29                        | 13                        |
-| Consolidated                                                                      | 9                         | 12                        |
-| Year-over-year Percentage Growth, excluding the effect of foreign exchange rates: |                           |                           |
-| North America                                                                     | 13 %                      | 12 %                      |
-| International                                                                     | 4                         | 11                        |
-| AWS                                                                               | 29                        | 13                        |
-| Consolidated                                                                      | 13                        | 12                        |
-| Net Sales Mix:                                                                    |                           |                           |
-| North America                                                                     | 61 %                      | 61 %                      |
-| International                                                                     | 23                        | 23                        |
-| AWS                                                                               | 16                        | 16                        |
-| Consolidated                                                                      | 100 %                     | 100 %                     |
+
+|                                                                                   | Year Ended December 31,               | Year Ended December 31, |
+| ----------------------------------------------------------------------------------- | --------------------------------------- | ------------------------- |
+|                                                                                   | 2022                                  | 2023                    |
+| Net Sales:                                                                        |                                       |                         |
+| North America                                                                     | $ 315,880                 | $ 352,828 |                         |
+| International                                                                     | 118,007                               | 131,200                 |
+| AWS                                                                               | 80,096                                | 90,757                  |
+| Consolidated                                                                      | $ 513,983                 | $ 574,785 |                         |
+| Year-over-year Percentage Growth (Decline):                                       |                                       |                         |
+| North America                                                                     | 13 %                                  | 12 %                    |
+| International                                                                     | (8)                                   | 11                      |
+| AWS                                                                               | 29                                    | 13                      |
+| Consolidated                                                                      | 9                                     | 12                      |
+| Year-over-year Percentage Growth, excluding the effect of foreign exchange rates: |                                       |                         |
+| North America                                                                     | 13 %                                  | 12 %                    |
+| International                                                                     | 4                                     | 11                      |
+| AWS                                                                               | 29                                    | 13                      |
+| Consolidated                                                                      | 13                                    | 12                      |
+| Net Sales Mix:                                                                    |                                       |                         |
+| North America                                                                     | 61 %                                  | 61 %                    |
+| International                                                                     | 23                                    | 23                      |
+| AWS                                                                               | 16                                    | 16                      |
+| Consolidated                                                                      | 100 %                                 | 100 %                   |
 
 Sales increased 12% in 2023, compared to the prior year. Changes in foreign exchange rates reduced net sales by $71 million in 2023. For a discussion of the effect of foreign exchange rates on sales growth, see 'Effect of Foreign Exchange Rates' below.
 
@@ -745,14 +745,15 @@ AWS sales increased 13% in 2023, compared to the prior year. The sales growth pr
 
 Operating income (loss) by segment is as follows (in millions):
 
-|                         | Year Ended December 31,   | Year Ended December 31,   |
-|-------------------------|---------------------------|---------------------------|
-|                         | 2022                      | 2023                      |
-| Operating Income (Loss) |                           |                           |
-| North America           | $ (2,847)                 | $ 14,877                  |
-| International           | (7,746)                   | (2,656)                   |
-| AWS                     | 22,841                    | 24,631                    |
-| Consolidated            | $ 12,248                  | $ 36,852                  |
+
+|                         | Year Ended December 31,              | Year Ended December 31, |
+| ------------------------- | -------------------------------------- | ------------------------- |
+|                         | 2022                                 | 2023                    |
+| Operating Income (Loss) |                                      |                         |
+| North America           | $ (2,847)                 | $ 14,877 |                         |
+| International           | (7,746)                              | (2,656)                 |
+| AWS                     | 22,841                               | 24,631                  |
+| Consolidated            | $ 12,248                  | $ 36,852 |                         |
 
 Operating income was $12.2 billion and $36.9 billion for 2022 and 2023. We believe that operating income is a more meaningful measure than gross profit and gross margin due to the diversity of our product categories and services.
 
@@ -768,31 +769,32 @@ The increase in AWS operating income in absolute dollars in 2023, compared to th
 
 Information about operating expenses is as follows (in millions):
 
-|                                             | Year Ended December 31,   | Year Ended December 31,   |
-|---------------------------------------------|---------------------------|---------------------------|
-|                                             | 2022                      | 2023                      |
-| Operating Expenses:                         |                           |                           |
-| Cost of sales                               | $ 288,831                 | $ 304,739                 |
-| Fulfillment                                 | 84,299                    | 90,619                    |
-| Technology and infrastructure               | 73,213                    | 85,622                    |
-| Sales and marketing                         | 42,238                    | 44,370                    |
-| General and administrative                  | 11,891                    | 11,816                    |
-| Other operating expense (income), net       | 1,263                     | 767                       |
-| Total operating expenses                    | $ 501,735                 | $ 537,933                 |
-| Year-over-year Percentage Growth (Decline): |                           |                           |
-| Cost of sales                               | 6 %                       | 6 %                       |
-| Fulfillment                                 | 12                        | 7                         |
-| Technology and infrastructure               | 31                        | 17                        |
-| Sales and marketing                         | 30                        | 5                         |
-| General and administrative                  | 35                        | (1)                       |
-| Other operating expense (income), net       | 1,936                     | (39)                      |
-| Percent of Net Sales:                       |                           |                           |
-| Cost of sales                               | 56.2 %                    | 53.0 %                    |
-| Fulfillment                                 | 16.4                      | 15.8                      |
-| Technology and infrastructure               | 14.2                      | 14.9                      |
-| Sales and marketing                         | 8.2                       | 7.7                       |
-| General and administrative                  | 2.3                       | 2.1                       |
-| Other operating expense (income), net       | 0.2                       | 0.1                       |
+
+|                                             | Year Ended December 31,               | Year Ended December 31, |
+| --------------------------------------------- | --------------------------------------- | ------------------------- |
+|                                             | 2022                                  | 2023                    |
+| Operating Expenses:                         |                                       |                         |
+| Cost of sales                               | $ 288,831                 | $ 304,739 |                         |
+| Fulfillment                                 | 84,299                                | 90,619                  |
+| Technology and infrastructure               | 73,213                                | 85,622                  |
+| Sales and marketing                         | 42,238                                | 44,370                  |
+| General and administrative                  | 11,891                                | 11,816                  |
+| Other operating expense (income), net       | 1,263                                 | 767                     |
+| Total operating expenses                    | $ 501,735                 | $ 537,933 |                         |
+| Year-over-year Percentage Growth (Decline): |                                       |                         |
+| Cost of sales                               | 6 %                                   | 6 %                     |
+| Fulfillment                                 | 12                                    | 7                       |
+| Technology and infrastructure               | 31                                    | 17                      |
+| Sales and marketing                         | 30                                    | 5                       |
+| General and administrative                  | 35                                    | (1)                     |
+| Other operating expense (income), net       | 1,936                                 | (39)                    |
+| Percent of Net Sales:                       |                                       |                         |
+| Cost of sales                               | 56.2 %                                | 53.0 %                  |
+| Fulfillment                                 | 16.4                                  | 15.8                    |
+| Technology and infrastructure               | 14.2                                  | 14.9                    |
+| Sales and marketing                         | 8.2                                   | 7.7                     |
+| General and administrative                  | 2.3                                   | 2.1                     |
+| Other operating expense (income), net       | 0.2                                   | 0.1                     |
 
 ## Cost of Sales
 
@@ -866,14 +868,15 @@ We provide multiple measures of free cash flows because we believe these measure
 
 Free cash flow is cash flow from operations reduced by 'Purchases of property and equipment, net of proceeds from sales and incentives.' The following is a reconciliation of free cash flow to the most comparable GAAP cash flow measure, 'Net cash provided by (used in) operating activities,' for 2022 and 2023 (in millions):
 
-|                                                                                | Year Ended December 31,   | Year Ended December 31,   |
-|--------------------------------------------------------------------------------|---------------------------|---------------------------|
-|                                                                                | 2022                      | 2023                      |
-| Net cash provided by (used in) operating activities                            | $ 46,752                  | $ 84,946                  |
-| Purchases of property and equipment, net of proceeds from sales and incentives | (58,321)                  | (48,133)                  |
-| Free cash flow                                                                 | $ (11,569)                | $ 36,813                  |
-| Net cash provided by (used in) investing activities                            | $ (37,601)                | $ (49,833)                |
-| Net cash provided by (used in) financing activities                            | $ 9,718                   | $ (15,879)                |
+
+|                                                                                | Year Ended December 31,                | Year Ended December 31, |
+| -------------------------------------------------------------------------------- | ---------------------------------------- | ------------------------- |
+|                                                                                | 2022                                   | 2023                    |
+| Net cash provided by (used in) operating activities                            | $ 46,752                  | $ 84,946   |                         |
+| Purchases of property and equipment, net of proceeds from sales and incentives | (58,321)                               | (48,133)                |
+| Free cash flow                                                                 | $ (11,569)                | $ 36,813   |                         |
+| Net cash provided by (used in) investing activities                            | $ (37,601)                | $ (49,833) |                         |
+| Net cash provided by (used in) financing activities                            | $ 9,718                   | $ (15,879) |                         |
 
 <!-- page break -->
 
@@ -881,34 +884,36 @@ Free cash flow is cash flow from operations reduced by 'Purchases of property an
 
 Free cash flow less principal repayments of finance leases and financing obligations is free cash flow reduced by 'Principal repayments of finance leases' and 'Principal repayments of financing obligations.' Principal repayments of finance leases and financing obligations approximates the actual payments of cash for our finance leases and financing obligations. The following is a reconciliation of free cash flow less principal repayments of finance leases and financing obligations to the most comparable GAAP cash flow measure, 'Net cash provided by (used in) operating activities,' for 2022 and 2023 (in millions):
 
-|                                                                                      | Year Ended December 31,   | Year Ended December 31,   |
-|--------------------------------------------------------------------------------------|---------------------------|---------------------------|
-|                                                                                      | 2022                      | 2023                      |
-| Net cash provided by (used in) operating activities                                  | $ 46,752                  | $ 84,946                  |
-| Purchases of property and equipment, net of proceeds from sales and incentives       | (58,321)                  | (48,133)                  |
-| Free cash flow                                                                       | (11,569)                  | 36,813                    |
-| Principal repayments of finance leases                                               | (7,941)                   | (4,384)                   |
-| Principal repayments of financing obligations                                        | (248)                     | (271)                     |
-| Free cash flow less principal repayments of finance leases and financing obligations | $ (19,758)                | $ 32,158                  |
-| Net cash provided by (used in) investing activities                                  | $ (37,601)                | $ (49,833)                |
-| Net cash provided by (used in) financing activities                                  | $ 9,718                   | $ (15,879)                |
+
+|                                                                                      | Year Ended December 31,                | Year Ended December 31, |
+| -------------------------------------------------------------------------------------- | ---------------------------------------- | ------------------------- |
+|                                                                                      | 2022                                   | 2023                    |
+| Net cash provided by (used in) operating activities                                  | $ 46,752                  | $ 84,946   |                         |
+| Purchases of property and equipment, net of proceeds from sales and incentives       | (58,321)                               | (48,133)                |
+| Free cash flow                                                                       | (11,569)                               | 36,813                  |
+| Principal repayments of finance leases                                               | (7,941)                                | (4,384)                 |
+| Principal repayments of financing obligations                                        | (248)                                  | (271)                   |
+| Free cash flow less principal repayments of finance leases and financing obligations | $ (19,758)                | $ 32,158   |                         |
+| Net cash provided by (used in) investing activities                                  | $ (37,601)                | $ (49,833) |                         |
+| Net cash provided by (used in) financing activities                                  | $ 9,718                   | $ (15,879) |                         |
 
 ## Free Cash Flow Less Equipment Finance Leases and Principal Repayments of All Other Finance Leases and Financing Obligations
 
 Free cash flow less equipment finance leases and principal repayments of all other finance leases and financing obligations is free cash flow reduced by equipment acquired under finance leases, which is included in 'Property and equipment acquired under finance leases, net of remeasurements and modifications,' principal repayments of all other finance lease liabilities, which is included in 'Principal repayments of finance leases,' and 'Principal repayments of financing obligations.' All other finance lease liabilities and financing obligations consists of property. In this measure, equipment acquired under finance leases is reflected as if these assets had been purchased with cash, which is not the case as these assets have been leased. The following is a reconciliation of free cash flow less equipment finance leases and principal repayments of all other finance leases and financing obligations to the most comparable GAAP cash flow measure, 'Net cash provided by (used in) operating activities,' for 2022 and 2023 (in millions):
 
-|                                                                                                                             | Year Ended December 31,   | Year Ended December 31,   |
-|-----------------------------------------------------------------------------------------------------------------------------|---------------------------|---------------------------|
-|                                                                                                                             | 2022                      | 2023                      |
-| Net cash provided by (used in) operating activities                                                                         | $ 46,752                  | $ 84,946                  |
-| Purchases of property and equipment, net of proceeds from sales and incentives                                              | (58,321)                  | (48,133)                  |
-| Free cash flow                                                                                                              | (11,569)                  | 36,813                    |
-| Equipment acquired under finance leases (1)                                                                                 | (299)                     | (310)                     |
-| Principal repayments of all other finance leases (2)                                                                        | (670)                     | (683)                     |
-| Principal repayments of financing obligations                                                                               | (248)                     | (271)                     |
-| Free cash flow less equipment finance leases and principal repayments of all other finance leases and financing obligations | $ (12,786)                | $ 35,549                  |
-| Net cash provided by (used in) investing activities                                                                         | $ (37,601)                | $ (49,833)                |
-| Net cash provided by (used in) financing activities                                                                         | $ 9,718                   | $ (15,879)                |
+
+|                                                                                                                             | Year Ended December 31,                | Year Ended December 31, |
+| ----------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------- | ------------------------- |
+|                                                                                                                             | 2022                                   | 2023                    |
+| Net cash provided by (used in) operating activities                                                                         | $ 46,752                  | $ 84,946   |                         |
+| Purchases of property and equipment, net of proceeds from sales and incentives                                              | (58,321)                               | (48,133)                |
+| Free cash flow                                                                                                              | (11,569)                               | 36,813                  |
+| Equipment acquired under finance leases (1)                                                                                 | (299)                                  | (310)                   |
+| Principal repayments of all other finance leases (2)                                                                        | (670)                                  | (683)                   |
+| Principal repayments of financing obligations                                                                               | (248)                                  | (271)                   |
+| Free cash flow less equipment finance leases and principal repayments of all other finance leases and financing obligations | $ (12,786)                | $ 35,549   |                         |
+| Net cash provided by (used in) investing activities                                                                         | $ (37,601)                | $ (49,833) |                         |
+| Net cash provided by (used in) financing activities                                                                         | $ 9,718                   | $ (15,879) |                         |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -924,12 +929,13 @@ All of these free cash flows measures have limitations as they omit certain comp
 
 Information regarding the effect of foreign exchange rates, versus the U.S. Dollar, on our net sales, operating expenses, and operating income is provided to show reported period operating results had the foreign exchange rates remained the same as those in effect in the comparable prior year period. The effect on our net sales, operating expenses, and operating income from changes in our foreign exchange rates versus the U.S. Dollar is as follows (in millions):
 
-|                    | Year Ended December 31, 2022   | Year Ended December 31, 2022   | Year Ended December 31, 2022   | Year Ended December 31, 2023   | Year Ended December 31, 2023   | Year Ended December 31, 2023   |
-|--------------------|--------------------------------|--------------------------------|--------------------------------|--------------------------------|--------------------------------|--------------------------------|
-|                    | As Reported                    | Exchange Rate Effect (1)       | At Prior Year Rates (2)        | As Reported                    | Exchange Rate Effect (1)       | At Prior Year Rates (2)        |
-| Net sales          | $ 513,983                      | $ 15,495                       | $ 529,478                      | $ 574,785                      | $ 71                           | $ 574,856                      |
-| Operating expenses | 501,735                        | 16,356                         | 518,091                        | 537,933                        | 531                            | 538,464                        |
-| Operating income   | 12,248                         | (861)                          | 11,387                         | 36,852                         | (460)                          | 36,392                         |
+
+|                    | Year Ended December 31, 2022              | Year Ended December 31, 2022               | Year Ended December 31, 2022               | Year Ended December 31, 2023 | Year Ended December 31, 2023 | Year Ended December 31, 2023 |
+| -------------------- | ------------------------------------------- | -------------------------------------------- | -------------------------------------------- | ------------------------------ | ------------------------------ | ------------------------------ |
+|                    | As Reported                               | Exchange Rate Effect (1)                   | At Prior Year Rates (2)                    | As Reported                  | Exchange Rate Effect (1)     | At Prior Year Rates (2)      |
+| Net sales          | $ 513,983                      | $ 15,495 | $ 529,478                      | $ 574,785 | $ 71                           | $ 574,856 |                              |                              |                              |
+| Operating expenses | 501,735                                   | 16,356                                     | 518,091                                    | 537,933                      | 531                          | 538,464                      |
+| Operating income   | 12,248                                    | (861)                                      | 11,387                                     | 36,852                       | (460)                        | 36,392                       |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -961,22 +967,23 @@ Our exposure to market risk for changes in interest rates relates primarily to o
 
 We generally invest our excess cash in AAA-rated money market funds and investment grade short- to intermediate-term marketable debt securities. Marketable debt securities with fixed interest rates may have their fair market value adversely affected due to a rise in interest rates, and we may suffer losses in principal if forced to sell securities that have declined in market value due to changes in interest rates. The following table provides information about our cash equivalents and marketable debt securities, including principal cash flows by expected maturity and the related weighted-average interest rates as of December 31, 2023 (in millions, except percentages):
 
-|                                                 | 2024     | 2025    | 2026    | 2027   | 2028   | Thereafter   | Total    | Estimated Fair Value as of December 31, 2023   |
-|-------------------------------------------------|----------|---------|---------|--------|--------|--------------|----------|------------------------------------------------|
-| Money market funds                              | $ 39,160 | $ -     | $ -     | $ -    | $ -    | $ -          | $ 39,160 | $ 39,160                                       |
-| Weighted average interest rate                  | 5.32 %   | - %     | - %     | - %    | - %    | - %          | 5.32 %   |                                                |
-| Corporate debt securities                       | 25,075   | 2,227   | 715     | 9      | -      | -            | 28,026   | 27,805                                         |
-| Weighted average interest rate                  | 5.13 %   | 1.30 %  | 1.51 %  | 2.33 % | - %    | - %          | 4.74 %   |                                                |
-| U.S. government and agency securities           | 552      | 501     | 398     | 50     | 43     | 230          | 1,774    | 1,699                                          |
-| Weighted average interest rate                  | 3.24 %   | 1.49 %  | 1.12 %  | 0.97 % | 0.67 % | 1.31 %       | 1.89 %   |                                                |
-| Asset-backed securities                         | 789      | 349     | 115     | 143    | 13     | 291          | 1,700    | 1,646                                          |
-| Weighted average interest rate                  | 1.34 %   | 2.09 %  | 1.20 %  | 1.67 % | 1.66 % | 1.33 %       | 1.51 %   |                                                |
-| Foreign government and agency securities        | 506      | -       | -       | -      | -      | -            | 506      | 505                                            |
-| Weighted average interest rate                  | 5.28 %   | - %     | - %     | - %    | - %    | - %          | 5.28 %   |                                                |
-| Other debt securities                           | 62       | 46      | -       | -      | -      | -            | 108      | 104                                            |
-| Weighted average interest rate                  | 0.55 %   | 1.07 %  | - %     | - %    | - %    | - %          | 0.78 %   |                                                |
-|                                                 | $ 66,144 | $ 3,123 | $ 1,228 | $ 202  | $ 56   | $ 521        | $ 71,274 |                                                |
-| Cash equivalents and marketable debt securities |          |         |         |        |        |              |          | $ 70,919                                       |
+
+|                                                 | 2024               | 2025            | 2026           | 2027                | 2028   | Thereafter | Total  | Estimated Fair Value as of December 31, 2023 |
+| ------------------------------------------------- | -------------------- | ----------------- | ---------------- | --------------------- | -------- | ------------ | -------- | ---------------------------------------------- |
+| Money market funds                              | $ 39,160 | $ -     | $ -     | $ -   | $ -    | $ -   | $ 39,160 | $ 39,160 |        |            |        |                                              |
+| Weighted average interest rate                  | 5.32 %             | - %             | - %            | - %                 | - %    | - %        | 5.32 % |                                              |
+| Corporate debt securities                       | 25,075             | 2,227           | 715            | 9                   | -      | -          | 28,026 | 27,805                                       |
+| Weighted average interest rate                  | 5.13 %             | 1.30 %          | 1.51 %         | 2.33 %              | - %    | - %        | 4.74 % |                                              |
+| U.S. government and agency securities           | 552                | 501             | 398            | 50                  | 43     | 230        | 1,774  | 1,699                                        |
+| Weighted average interest rate                  | 3.24 %             | 1.49 %          | 1.12 %         | 0.97 %              | 0.67 % | 1.31 %     | 1.89 % |                                              |
+| Asset-backed securities                         | 789                | 349             | 115            | 143                 | 13     | 291        | 1,700  | 1,646                                        |
+| Weighted average interest rate                  | 1.34 %             | 2.09 %          | 1.20 %         | 1.67 %              | 1.66 % | 1.33 %     | 1.51 % |                                              |
+| Foreign government and agency securities        | 506                | -               | -              | -                   | -      | -          | 506    | 505                                          |
+| Weighted average interest rate                  | 5.28 %             | - %             | - %            | - %                 | - %    | - %        | 5.28 % |                                              |
+| Other debt securities                           | 62                 | 46              | -              | -                   | -      | -          | 108    | 104                                          |
+| Weighted average interest rate                  | 0.55 %             | 1.07 %          | - %            | - %                 | - %    | - %        | 0.78 % |                                              |
+|                                                 | $ 66,144 | $ 3,123 | $ 1,228 | $ 202 | $ 56   | $ 521 | $ 71,274            |        |            |        |                                              |
+| Cash equivalents and marketable debt securities |                    |                 |                |                     |        |            |        | $ 70,919                                     |
 
 As of December 31, 2023, we had long-term debt with a face value of $67.2 billion, including the current portion, primarily consisting of fixed rate unsecured senior notes. See Item 8 of Part II, 'Financial Statements and Supplementary Data - Note 6 - Debt' for additional information.
 
@@ -1004,15 +1011,16 @@ As of December 31, 2023, our recorded value in equity, equity warrant, and conve
 
 ## INDEX TO CONSOLIDATED FINANCIAL STATEMENTS
 
-|                                                                                           |   Page |
-|-------------------------------------------------------------------------------------------|--------|
-| Report of Ernst & Young LLP, Independent Registered Public Accounting Firm (PCAOB ID: 42) |     35 |
-| Consolidated Statements of Cash Flows                                                     |     37 |
-| Consolidated Statements of Operations                                                     |     38 |
-| Consolidated Statements of Comprehensive Income (Loss)                                    |     39 |
-| Consolidated Balance Sheets                                                               |     40 |
-| Consolidated Statements of Stockholders' Equity                                           |     41 |
-| Notes to Consolidated Financial Statements                                                |     42 |
+
+|                                                                                           | Page |
+| ------------------------------------------------------------------------------------------- | ------ |
+| Report of Ernst & Young LLP, Independent Registered Public Accounting Firm (PCAOB ID: 42) | 35   |
+| Consolidated Statements of Cash Flows                                                     | 37   |
+| Consolidated Statements of Operations                                                     | 38   |
+| Consolidated Statements of Comprehensive Income (Loss)                                    | 39   |
+| Consolidated Balance Sheets                                                               | 40   |
+| Consolidated Statements of Stockholders' Equity                                           | 41   |
+| Notes to Consolidated Financial Statements                                                | 42   |
 
 <!-- page break -->
 
@@ -1062,44 +1070,45 @@ We have served as the Company's auditor since 1996. Seattle, Washington February
 
 ## (in millions)
 
-|                                                                                                                          | Year Ended December 31,   | Year Ended December 31,   | Year Ended December 31,   |
-|--------------------------------------------------------------------------------------------------------------------------|---------------------------|---------------------------|---------------------------|
-|                                                                                                                          | 2021                      | 2022                      | 2023                      |
-| CASH, CASH EQUIVALENTS, AND RESTRICTED CASH, BEGINNING OF PERIOD                                                         | $ 42,377                  | $ 36,477                  | $ 54,253                  |
-| OPERATING ACTIVITIES:                                                                                                    |                           |                           |                           |
-| Net income (loss)                                                                                                        | 33,364                    | (2,722)                   | 30,425                    |
-| Adjustments to reconcile net income (loss) to net cash from operating activities:                                        |                           |                           |                           |
-| Depreciation and amortization of property and equipment and capitalized content costs, operating lease assets, and other | 34,433                    | 41,921                    | 48,663                    |
-| Stock-based compensation                                                                                                 | 12,757                    | 19,621                    | 24,023                    |
-| Non-operating expense (income), net                                                                                      | (14,306)                  | 16,966                    | (748)                     |
-| Deferred income taxes                                                                                                    | (310)                     | (8,148)                   | (5,876)                   |
-| Changes in operating assets and liabilities:                                                                             |                           |                           |                           |
-| Inventories                                                                                                              | (9,487)                   | (2,592)                   | 1,449                     |
-| Accounts receivable, net and other                                                                                       | (9,145)                   | (8,622)                   | (8,348)                   |
-| Other assets                                                                                                             | (9,018)                   | (13,275)                  | (12,265)                  |
-| Accounts payable                                                                                                         | 3,602                     | 2,945                     | 5,473                     |
-| Accrued expenses and other                                                                                               | 2,123                     | (1,558)                   | (2,428)                   |
-| Unearned revenue                                                                                                         | 2,314                     | 2,216                     | 4,578                     |
-| Net cash provided by (used in) operating activities                                                                      | 46,327                    | 46,752                    | 84,946                    |
-| INVESTING ACTIVITIES:                                                                                                    |                           |                           |                           |
-| Purchases of property and equipment                                                                                      | (61,053)                  | (63,645)                  | (52,729)                  |
-| Proceeds from property and equipment sales and incentives                                                                | 5,657                     | 5,324                     | 4,596                     |
-| Acquisitions, net of cash acquired, non-marketable investments, and other                                                | (1,985)                   | (8,316)                   | (5,839)                   |
-| Sales and maturities of marketable securities                                                                            | 59,384                    | 31,601                    | 5,627                     |
-| Purchases of marketable securities                                                                                       | (60,157)                  | (2,565)                   | (1,488)                   |
-| Net cash provided by (used in) investing activities                                                                      | (58,154)                  | (37,601)                  | (49,833)                  |
-| FINANCING ACTIVITIES:                                                                                                    |                           |                           |                           |
-| Common stock repurchased                                                                                                 | -                         | (6,000)                   | -                         |
-| Proceeds from short-term debt, and other                                                                                 | 7,956                     | 41,553                    | 18,129                    |
-| Repayments of short-term debt, and other                                                                                 | (7,753)                   | (37,554)                  | (25,677)                  |
-| Proceeds from long-term debt                                                                                             | 19,003                    | 21,166                    | -                         |
-| Repayments of long-term debt                                                                                             | (1,590)                   | (1,258)                   | (3,676)                   |
-| Principal repayments of finance leases                                                                                   | (11,163)                  | (7,941)                   | (4,384)                   |
-| Principal repayments of financing obligations                                                                            | (162)                     | (248)                     | (271)                     |
-| Net cash provided by (used in) financing activities                                                                      | 6,291                     | 9,718                     | (15,879)                  |
-| Foreign currency effect on cash, cash equivalents, and restricted cash                                                   | (364)                     | (1,093)                   | 403                       |
-| Net increase (decrease) in cash, cash equivalents, and restricted cash                                                   | (5,900)                   | 17,776                    | 19,637                    |
-| CASH, CASH EQUIVALENTS, AND RESTRICTED CASH, END OF PERIOD                                                               | $ 36,477                  | $ 54,253                  | $ 73,890                  |
+
+|                                                                                                                          | Year Ended December 31,              | Year Ended December 31, | Year Ended December 31, |
+| -------------------------------------------------------------------------------------------------------------------------- | -------------------------------------- | ------------------------- | ------------------------- |
+|                                                                                                                          | 2021                                 | 2022                    | 2023                    |
+| CASH, CASH EQUIVALENTS, AND RESTRICTED CASH, BEGINNING OF PERIOD                                                         | $ 42,377                  | $ 36,477 | $ 54,253                |                         |
+| OPERATING ACTIVITIES:                                                                                                    |                                      |                         |                         |
+| Net income (loss)                                                                                                        | 33,364                               | (2,722)                 | 30,425                  |
+| Adjustments to reconcile net income (loss) to net cash from operating activities:                                        |                                      |                         |                         |
+| Depreciation and amortization of property and equipment and capitalized content costs, operating lease assets, and other | 34,433                               | 41,921                  | 48,663                  |
+| Stock-based compensation                                                                                                 | 12,757                               | 19,621                  | 24,023                  |
+| Non-operating expense (income), net                                                                                      | (14,306)                             | 16,966                  | (748)                   |
+| Deferred income taxes                                                                                                    | (310)                                | (8,148)                 | (5,876)                 |
+| Changes in operating assets and liabilities:                                                                             |                                      |                         |                         |
+| Inventories                                                                                                              | (9,487)                              | (2,592)                 | 1,449                   |
+| Accounts receivable, net and other                                                                                       | (9,145)                              | (8,622)                 | (8,348)                 |
+| Other assets                                                                                                             | (9,018)                              | (13,275)                | (12,265)                |
+| Accounts payable                                                                                                         | 3,602                                | 2,945                   | 5,473                   |
+| Accrued expenses and other                                                                                               | 2,123                                | (1,558)                 | (2,428)                 |
+| Unearned revenue                                                                                                         | 2,314                                | 2,216                   | 4,578                   |
+| Net cash provided by (used in) operating activities                                                                      | 46,327                               | 46,752                  | 84,946                  |
+| INVESTING ACTIVITIES:                                                                                                    |                                      |                         |                         |
+| Purchases of property and equipment                                                                                      | (61,053)                             | (63,645)                | (52,729)                |
+| Proceeds from property and equipment sales and incentives                                                                | 5,657                                | 5,324                   | 4,596                   |
+| Acquisitions, net of cash acquired, non-marketable investments, and other                                                | (1,985)                              | (8,316)                 | (5,839)                 |
+| Sales and maturities of marketable securities                                                                            | 59,384                               | 31,601                  | 5,627                   |
+| Purchases of marketable securities                                                                                       | (60,157)                             | (2,565)                 | (1,488)                 |
+| Net cash provided by (used in) investing activities                                                                      | (58,154)                             | (37,601)                | (49,833)                |
+| FINANCING ACTIVITIES:                                                                                                    |                                      |                         |                         |
+| Common stock repurchased                                                                                                 | -                                    | (6,000)                 | -                       |
+| Proceeds from short-term debt, and other                                                                                 | 7,956                                | 41,553                  | 18,129                  |
+| Repayments of short-term debt, and other                                                                                 | (7,753)                              | (37,554)                | (25,677)                |
+| Proceeds from long-term debt                                                                                             | 19,003                               | 21,166                  | -                       |
+| Repayments of long-term debt                                                                                             | (1,590)                              | (1,258)                 | (3,676)                 |
+| Principal repayments of finance leases                                                                                   | (11,163)                             | (7,941)                 | (4,384)                 |
+| Principal repayments of financing obligations                                                                            | (162)                                | (248)                   | (271)                   |
+| Net cash provided by (used in) financing activities                                                                      | 6,291                                | 9,718                   | (15,879)                |
+| Foreign currency effect on cash, cash equivalents, and restricted cash                                                   | (364)                                | (1,093)                 | 403                     |
+| Net increase (decrease) in cash, cash equivalents, and restricted cash                                                   | (5,900)                              | 17,776                  | 19,637                  |
+| CASH, CASH EQUIVALENTS, AND RESTRICTED CASH, END OF PERIOD                                                               | $ 36,477                  | $ 54,253 | $ 73,890                |                         |
 
 See accompanying notes to consolidated financial statements.
 
@@ -1109,34 +1118,35 @@ See accompanying notes to consolidated financial statements.
 
 (in millions, except per share data)
 
-|                                                                    | Year Ended December 31,   | Year Ended December 31,   | Year Ended December 31,   |
-|--------------------------------------------------------------------|---------------------------|---------------------------|---------------------------|
-|                                                                    | 2021                      | 2022                      | 2023                      |
-| Net product sales                                                  | $ 241,787                 | $ 242,901                 | $ 255,887                 |
-| Net service sales                                                  | 228,035                   | 271,082                   | 318,898                   |
-| Total net sales                                                    | 469,822                   | 513,983                   | 574,785                   |
-| Operating expenses:                                                |                           |                           |                           |
-| Cost of sales                                                      | 272,344                   | 288,831                   | 304,739                   |
-| Fulfillment                                                        | 75,111                    | 84,299                    | 90,619                    |
-| Technology and infrastructure                                      | 56,052                    | 73,213                    | 85,622                    |
-| Sales and marketing                                                | 32,551                    | 42,238                    | 44,370                    |
-| General and administrative                                         | 8,823                     | 11,891                    | 11,816                    |
-| Other operating expense (income), net                              | 62                        | 1,263                     | 767                       |
-| Total operating expenses                                           | 444,943                   | 501,735                   | 537,933                   |
-| Operating income                                                   | 24,879                    | 12,248                    | 36,852                    |
-| Interest income                                                    | 448                       | 989                       | 2,949                     |
-| Interest expense                                                   | (1,809)                   | (2,367)                   | (3,182)                   |
-| Other income (expense), net                                        | 14,633                    | (16,806)                  | 938                       |
-| Total non-operating income (expense)                               | 13,272                    | (18,184)                  | 705                       |
-| Income (loss) before income taxes                                  | 38,151                    | (5,936)                   | 37,557                    |
-| Benefit (provision) for income taxes                               | (4,791)                   | 3,217                     | (7,120)                   |
-| Equity-method investment activity, net of tax                      | 4                         | (3)                       | (12)                      |
-| Net income (loss)                                                  | $ 33,364                  | $ (2,722)                 | $ 30,425                  |
-| Basic earnings per share                                           | $ 3.30                    | $ (0.27)                  | $ 2.95                    |
-| Diluted earnings per share                                         | $ 3.24                    | $ (0.27)                  | $ 2.90                    |
-| Weighted-average shares used in computation of earnings per share: |                           |                           |                           |
-| Basic                                                              | 10,117                    | 10,189                    | 10,304                    |
-| Diluted                                                            | 10,296                    | 10,189                    | 10,492                    |
+
+|                                                                    | Year Ended December 31,               | Year Ended December 31, | Year Ended December 31, |
+| -------------------------------------------------------------------- | --------------------------------------- | ------------------------- | ------------------------- |
+|                                                                    | 2021                                  | 2022                    | 2023                    |
+| Net product sales                                                  | $ 241,787                 | $ 242,901 | $ 255,887               |                         |
+| Net service sales                                                  | 228,035                               | 271,082                 | 318,898                 |
+| Total net sales                                                    | 469,822                               | 513,983                 | 574,785                 |
+| Operating expenses:                                                |                                       |                         |                         |
+| Cost of sales                                                      | 272,344                               | 288,831                 | 304,739                 |
+| Fulfillment                                                        | 75,111                                | 84,299                  | 90,619                  |
+| Technology and infrastructure                                      | 56,052                                | 73,213                  | 85,622                  |
+| Sales and marketing                                                | 32,551                                | 42,238                  | 44,370                  |
+| General and administrative                                         | 8,823                                 | 11,891                  | 11,816                  |
+| Other operating expense (income), net                              | 62                                    | 1,263                   | 767                     |
+| Total operating expenses                                           | 444,943                               | 501,735                 | 537,933                 |
+| Operating income                                                   | 24,879                                | 12,248                  | 36,852                  |
+| Interest income                                                    | 448                                   | 989                     | 2,949                   |
+| Interest expense                                                   | (1,809)                               | (2,367)                 | (3,182)                 |
+| Other income (expense), net                                        | 14,633                                | (16,806)                | 938                     |
+| Total non-operating income (expense)                               | 13,272                                | (18,184)                | 705                     |
+| Income (loss) before income taxes                                  | 38,151                                | (5,936)                 | 37,557                  |
+| Benefit (provision) for income taxes                               | (4,791)                               | 3,217                   | (7,120)                 |
+| Equity-method investment activity, net of tax                      | 4                                     | (3)                     | (12)                    |
+| Net income (loss)                                                  | $ 33,364                  | $ (2,722) | $ 30,425                |                         |
+| Basic earnings per share                                           | $ 3.30                    | $ (0.27)  | $ 2.95                  |                         |
+| Diluted earnings per share                                         | $ 3.24                    | $ (0.27)  | $ 2.90                  |                         |
+| Weighted-average shares used in computation of earnings per share: |                                       |                         |                         |
+| Basic                                                              | 10,117                                | 10,189                  | 10,304                  |
+| Diluted                                                            | 10,296                                | 10,189                  | 10,492                  |
 
 See accompanying notes to consolidated financial statements.
 
@@ -1146,19 +1156,20 @@ See accompanying notes to consolidated financial statements.
 
 ## (in millions)
 
-|                                                                                                                                  | Year Ended December 31,   | Year Ended December 31,   | Year Ended December 31,   |
-|----------------------------------------------------------------------------------------------------------------------------------|---------------------------|---------------------------|---------------------------|
-|                                                                                                                                  | 2021                      | 2022                      | 2023                      |
-| Net income (loss)                                                                                                                | $ 33,364                  | $ (2,722)                 | $ 30,425                  |
-| Other comprehensive income (loss):                                                                                               |                           |                           |                           |
-| Foreign currency translation adjustments, net of tax of $47, $100, and $(55)                                                     | (819)                     | (2,586)                   | 1,027                     |
-| Available-for-sale debt securities:                                                                                              |                           |                           |                           |
-| Change in net unrealized gains (losses), net of tax of $72, $159, and $(110)                                                     | (343)                     | (823)                     | 366                       |
-| Less: reclassification adjustment for losses (gains) included in 'Other income (expense), net,' net of tax of $13, $0, and $(15) | (34)                      | 298                       | 50                        |
-| Net change                                                                                                                       | (377)                     | (525)                     | 416                       |
-| Other, net of tax of $0, $0, and $(1)                                                                                            | -                         | -                         | 4                         |
-| Total other comprehensive income (loss)                                                                                          | (1,196)                   | (3,111)                   | 1,447                     |
-| Comprehensive income (loss)                                                                                                      | $ 32,168                  | $ (5,833)                 | $ 31,872                  |
+
+|                                                                                                                                  | Year Ended December 31,               | Year Ended December 31, | Year Ended December 31, |
+| ---------------------------------------------------------------------------------------------------------------------------------- | --------------------------------------- | ------------------------- | ------------------------- |
+|                                                                                                                                  | 2021                                  | 2022                    | 2023                    |
+| Net income (loss)                                                                                                                | $ 33,364                  | $ (2,722) | $ 30,425                |                         |
+| Other comprehensive income (loss):                                                                                               |                                       |                         |                         |
+| Foreign currency translation adjustments, net of tax of $47, $100, and $(55)                                                     | (819)                                 | (2,586)                 | 1,027                   |
+| Available-for-sale debt securities:                                                                                              |                                       |                         |                         |
+| Change in net unrealized gains (losses), net of tax of $72, $159, and $(110)                                                     | (343)                                 | (823)                   | 366                     |
+| Less: reclassification adjustment for losses (gains) included in 'Other income (expense), net,' net of tax of $13, $0, and $(15) | (34)                                  | 298                     | 50                      |
+| Net change                                                                                                                       | (377)                                 | (525)                   | 416                     |
+| Other, net of tax of $0, $0, and $(1)                                                                                            | -                                     | -                       | 4                       |
+| Total other comprehensive income (loss)                                                                                          | (1,196)                               | (3,111)                 | 1,447                   |
+| Comprehensive income (loss)                                                                                                      | $ 32,168                  | $ (5,833) | $ 31,872                |                         |
 
 See accompanying notes to consolidated financial statements.
 
@@ -1168,40 +1179,41 @@ See accompanying notes to consolidated financial statements.
 
 (in millions, except per share data)
 
-|                                                                                                                                  | December 31,   | December 31,   |
-|----------------------------------------------------------------------------------------------------------------------------------|----------------|----------------|
-|                                                                                                                                  | 2022           | 2023           |
-| ASSETS                                                                                                                           |                |                |
-| Current assets:                                                                                                                  |                |                |
-| Cash and cash equivalents                                                                                                        | $ 53,888       | $ 73,387       |
-| Marketable securities                                                                                                            | 16,138         | 13,393         |
-| Inventories                                                                                                                      | 34,405         | 33,318         |
-| Accounts receivable, net and other                                                                                               | 42,360         | 52,253         |
-| Total current assets                                                                                                             | 146,791        | 172,351        |
-| Property and equipment, net                                                                                                      | 186,715        | 204,177        |
-| Operating leases                                                                                                                 | 66,123         | 72,513         |
-| Goodwill                                                                                                                         | 20,288         | 22,789         |
-| Other assets                                                                                                                     | 42,758         | 56,024         |
-| Total assets                                                                                                                     | $ 462,675      | $ 527,854      |
-| LIABILITIES AND STOCKHOLDERS' EQUITY                                                                                             |                |                |
-| Current liabilities:                                                                                                             |                |                |
-| Accounts payable                                                                                                                 | $ 79,600       | $ 84,981       |
-| Accrued expenses and other                                                                                                       | 62,566         | 64,709         |
-| Unearned revenue                                                                                                                 | 13,227         | 15,227         |
-| Total current liabilities                                                                                                        | 155,393        | 164,917        |
-| Long-term lease liabilities                                                                                                      | 72,968         | 77,297         |
-| Long-term debt                                                                                                                   | 67,150         | 58,314         |
-| Other long-term liabilities                                                                                                      | 21,121         | 25,451         |
-| Commitments and contingencies (Note 7)                                                                                           |                |                |
-| Stockholders' equity:                                                                                                            |                |                |
-| Preferred stock ($0.01 par value; 500 shares authorized; no shares issued or outstanding)                                        | -              | -              |
-| Common stock ($0.01 par value; 100,000 shares authorized; 10,757 and 10,898 shares issued; 10,242 and 10,383 shares outstanding) | 108            | 109            |
-| Treasury stock, at cost                                                                                                          | (7,837)        | (7,837)        |
-| Additional paid-in capital                                                                                                       | 75,066         | 99,025         |
-| Accumulated other comprehensive income (loss)                                                                                    | (4,487)        | (3,040)        |
-| Retained earnings                                                                                                                | 83,193         | 113,618        |
-| Total stockholders' equity                                                                                                       | 146,043        | 201,875        |
-| Total liabilities and stockholders' equity                                                                                       | $ 462,675      | $ 527,854      |
+
+|                                                                                                                                  | December 31,               | December 31, |
+| ---------------------------------------------------------------------------------------------------------------------------------- | ---------------------------- | -------------- |
+|                                                                                                                                  | 2022                       | 2023         |
+| ASSETS                                                                                                                           |                            |              |
+| Current assets:                                                                                                                  |                            |              |
+| Cash and cash equivalents                                                                                                        | $ 53,888       | $ 73,387  |              |
+| Marketable securities                                                                                                            | 16,138                     | 13,393       |
+| Inventories                                                                                                                      | 34,405                     | 33,318       |
+| Accounts receivable, net and other                                                                                               | 42,360                     | 52,253       |
+| Total current assets                                                                                                             | 146,791                    | 172,351      |
+| Property and equipment, net                                                                                                      | 186,715                    | 204,177      |
+| Operating leases                                                                                                                 | 66,123                     | 72,513       |
+| Goodwill                                                                                                                         | 20,288                     | 22,789       |
+| Other assets                                                                                                                     | 42,758                     | 56,024       |
+| Total assets                                                                                                                     | $ 462,675      | $ 527,854 |              |
+| LIABILITIES AND STOCKHOLDERS' EQUITY                                                                                             |                            |              |
+| Current liabilities:                                                                                                             |                            |              |
+| Accounts payable                                                                                                                 | $ 79,600       | $ 84,981  |              |
+| Accrued expenses and other                                                                                                       | 62,566                     | 64,709       |
+| Unearned revenue                                                                                                                 | 13,227                     | 15,227       |
+| Total current liabilities                                                                                                        | 155,393                    | 164,917      |
+| Long-term lease liabilities                                                                                                      | 72,968                     | 77,297       |
+| Long-term debt                                                                                                                   | 67,150                     | 58,314       |
+| Other long-term liabilities                                                                                                      | 21,121                     | 25,451       |
+| Commitments and contingencies (Note 7)                                                                                           |                            |              |
+| Stockholders' equity:                                                                                                            |                            |              |
+| Preferred stock ($0.01 par value; 500 shares authorized; no shares issued or outstanding)                                        | -                          | -            |
+| Common stock ($0.01 par value; 100,000 shares authorized; 10,757 and 10,898 shares issued; 10,242 and 10,383 shares outstanding) | 108                        | 109          |
+| Treasury stock, at cost                                                                                                          | (7,837)                    | (7,837)      |
+| Additional paid-in capital                                                                                                       | 75,066                     | 99,025       |
+| Accumulated other comprehensive income (loss)                                                                                    | (4,487)                    | (3,040)      |
+| Retained earnings                                                                                                                | 83,193                     | 113,618      |
+| Total stockholders' equity                                                                                                       | 146,043                    | 201,875      |
+| Total liabilities and stockholders' equity                                                                                       | $ 462,675      | $ 527,854 |              |
 
 See accompanying notes to consolidated financial statements.
 
@@ -1211,23 +1223,24 @@ See accompanying notes to consolidated financial statements.
 
 ## (in millions)
 
-|                                                                      | Common Stock   | Common Stock   | Common Stock   |                            |                                               |                   |                            |
-|----------------------------------------------------------------------|----------------|----------------|----------------|----------------------------|-----------------------------------------------|-------------------|----------------------------|
-|                                                                      | Shares         | Amount         | Treasury Stock | Additional Paid-In Capital | Accumulated Other Comprehensive Income (Loss) | Retained Earnings | Total Stockholders' Equity |
-| Balance as of January 1, 2021                                        | 10,066         | $ 105          | $ (1,837)      | $ 42,765                   | $ (180)                                       | $ 52,551          | $ 93,404                   |
-| Net income                                                           | -              | -              | -              | -                          | -                                             | 33,364            | 33,364                     |
-| Other comprehensive income (loss)                                    | -              | -              | -              | -                          | (1,196)                                       | -                 | (1,196)                    |
-| Stock-based compensation and issuance of employee benefit plan stock | 109            | 1              | -              | 12,672                     | -                                             | -                 | 12,673                     |
-| Balance as of December 31, 2021                                      | 10,175         | 106            | (1,837)        | 55,437                     | (1,376)                                       | 85,915            | 138,245                    |
-| Net loss                                                             | -              | -              | -              | -                          | -                                             | (2,722)           | (2,722)                    |
-| Other comprehensive income (loss)                                    | -              | -              | -              | -                          | (3,111)                                       | -                 | (3,111)                    |
-| Stock-based compensation and issuance of employee benefit plan stock | 113            | 2              | -              | 19,629                     | -                                             | -                 | 19,631                     |
-| Common stock repurchased                                             | (46)           | -              | (6,000)        | -                          | -                                             | -                 | (6,000)                    |
-| Balance as of December 31, 2022                                      | 10,242         | 108            | (7,837)        | 75,066                     | (4,487)                                       | 83,193            | 146,043                    |
-| Net income                                                           | -              | -              | -              | -                          | -                                             | 30,425            | 30,425                     |
-| Other comprehensive income (loss)                                    | -              | -              | -              | -                          | 1,447                                         | -                 | 1,447                      |
-| Stock-based compensation and issuance of employee benefit plan stock | 141            | 1              | -              | 23,959                     | -                                             | -                 | 23,960                     |
-| Balance as of December 31, 2023                                      | 10,383         | $ 109          | $ (7,837)      | $ 99,025                   | $ (3,040)                                     | $ 113,618         | $ 201,875                  |
+
+|                                                                      | Common Stock | Common Stock               | Common Stock                           |                               |                                               |                   |                            |
+| ---------------------------------------------------------------------- | -------------- | ---------------------------- | ---------------------------------------- | ------------------------------- | ----------------------------------------------- | ------------------- | ---------------------------- |
+|                                                                      | Shares       | Amount                     | Treasury Stock                         | Additional Paid-In Capital    | Accumulated Other Comprehensive Income (Loss) | Retained Earnings | Total Stockholders' Equity |
+| Balance as of January 1, 2021                                        | 10,066       | $ 105          | $ (1,837) | $ 42,765                   | $ (180)   | $ 52,551          | $ 93,404  |                                               |                   |                            |
+| Net income                                                           | -            | -                          | -                                      | -                             | -                                             | 33,364            | 33,364                     |
+| Other comprehensive income (loss)                                    | -            | -                          | -                                      | -                             | (1,196)                                       | -                 | (1,196)                    |
+| Stock-based compensation and issuance of employee benefit plan stock | 109          | 1                          | -                                      | 12,672                        | -                                             | -                 | 12,673                     |
+| Balance as of December 31, 2021                                      | 10,175       | 106                        | (1,837)                                | 55,437                        | (1,376)                                       | 85,915            | 138,245                    |
+| Net loss                                                             | -            | -                          | -                                      | -                             | -                                             | (2,722)           | (2,722)                    |
+| Other comprehensive income (loss)                                    | -            | -                          | -                                      | -                             | (3,111)                                       | -                 | (3,111)                    |
+| Stock-based compensation and issuance of employee benefit plan stock | 113          | 2                          | -                                      | 19,629                        | -                                             | -                 | 19,631                     |
+| Common stock repurchased                                             | (46)         | -                          | (6,000)                                | -                             | -                                             | -                 | (6,000)                    |
+| Balance as of December 31, 2022                                      | 10,242       | 108                        | (7,837)                                | 75,066                        | (4,487)                                       | 83,193            | 146,043                    |
+| Net income                                                           | -            | -                          | -                                      | -                             | -                                             | 30,425            | 30,425                     |
+| Other comprehensive income (loss)                                    | -            | -                          | -                                      | -                             | 1,447                                         | -                 | 1,447                      |
+| Stock-based compensation and issuance of employee benefit plan stock | 141          | 1                          | -                                      | 23,959                        | -                                             | -                 | 23,960                     |
+| Balance as of December 31, 2023                                      | 10,383       | $ 109          | $ (7,837) | $ 99,025                   | $ (3,040) | $ 113,618         | $ 201,875 |                                               |                   |                            |
 
 See accompanying notes to consolidated financial statements.
 
@@ -1271,19 +1284,20 @@ Charges for impairment, expenses for terminating contracts and other commitments
 
 The following table shows supplemental cash flow information (in millions):
 
-|                                                                                                                                                           | Year Ended December 31,   | Year Ended December 31,   | Year Ended December 31,   |
-|-----------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------|---------------------------|---------------------------|
-|                                                                                                                                                           | 2021                      | 2022                      | 2023                      |
-| SUPPLEMENTAL CASH FLOW INFORMATION:                                                                                                                       |                           |                           |                           |
-| Cash paid for interest on debt, net of capitalized interest                                                                                               | $ 1,098                   | $ 1,561                   | $ 2,608                   |
-| Cash paid for operating leases                                                                                                                            | $ 6,722                   | $ 8,633                   | $ 10,453                  |
-| Cash paid for interest on finance leases                                                                                                                  | $ 521                     | $ 374                     | $ 308                     |
-| Cash paid for interest on financing obligations                                                                                                           | $ 153                     | $ 207                     | $ 196                     |
-| Cash paid for income taxes, net of refunds                                                                                                                | $ 3,688                   | $ 6,035                   | $ 11,179                  |
-| Assets acquired under operating leases                                                                                                                    | $ 25,369                  | $ 18,800                  | $ 14,052                  |
-| Property and equipment acquired under finance leases, net of remeasurements and modifications                                                             | $ 7,061                   | $ 675                     | $ 642                     |
-| Property and equipment recognized during the construction period of build-to-suit lease arrangements                                                      | $ 5,846                   | $ 3,187                   | $ 357                     |
-| Property and equipment derecognized after the construction period of build-to-suit lease arrangements, with the associated leases recognized as operating | $ 230                     | $ 5,158                   | $ 1,374                   |
+
+|                                                                                                                                                           | Year Ended December 31,              | Year Ended December 31, | Year Ended December 31, |
+| ----------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------- | ------------------------- | ------------------------- |
+|                                                                                                                                                           | 2021                                 | 2022                    | 2023                    |
+| SUPPLEMENTAL CASH FLOW INFORMATION:                                                                                                                       |                                      |                         |                         |
+| Cash paid for interest on debt, net of capitalized interest                                                                                               | $ 1,098                   | $ 1,561  | $ 2,608                 |                         |
+| Cash paid for operating leases                                                                                                                            | $ 6,722                   | $ 8,633  | $ 10,453                |                         |
+| Cash paid for interest on finance leases                                                                                                                  | $ 521                     | $ 374    | $ 308                   |                         |
+| Cash paid for interest on financing obligations                                                                                                           | $ 153                     | $ 207    | $ 196                   |                         |
+| Cash paid for income taxes, net of refunds                                                                                                                | $ 3,688                   | $ 6,035  | $ 11,179                |                         |
+| Assets acquired under operating leases                                                                                                                    | $ 25,369                  | $ 18,800 | $ 14,052                |                         |
+| Property and equipment acquired under finance leases, net of remeasurements and modifications                                                             | $ 7,061                   | $ 675    | $ 642                   |                         |
+| Property and equipment recognized during the construction period of build-to-suit lease arrangements                                                      | $ 5,846                   | $ 3,187  | $ 357                   |                         |
+| Property and equipment derecognized after the construction period of build-to-suit lease arrangements, with the associated leases recognized as operating | $ 230                     | $ 5,158  | $ 1,374                 |                         |
 
 ## Earnings Per Share
 
@@ -1291,12 +1305,13 @@ Basic earnings per share is calculated using our weighted-average outstanding co
 
 The following table shows the calculation of diluted shares (in millions):
 
-|                                                          |   Year Ended December 31, | Year Ended December 31,   |   Year Ended December 31, |
-|----------------------------------------------------------|---------------------------|---------------------------|---------------------------|
-|                                                          |                      2021 | 2022                      |                      2023 |
-| Shares used in computation of basic earnings per share   |                    10,117 | 10,189                    |                    10,304 |
-| Total dilutive effect of outstanding stock awards        |                       179 | -                         |                       188 |
-| Shares used in computation of diluted earnings per share |                    10,296 | 10,189                    |                    10,492 |
+
+|                                                          | Year Ended December 31, | Year Ended December 31, | Year Ended December 31, |
+| ---------------------------------------------------------- | ------------------------- | ------------------------- | ------------------------- |
+|                                                          | 2021                    | 2022                    | 2023                    |
+| Shares used in computation of basic earnings per share   | 10,117                  | 10,189                  | 10,304                  |
+| Total dilutive effect of outstanding stock awards        | 179                     | -                       | 188                     |
+| Shares used in computation of diluted earnings per share | 10,296                  | 10,189                  | 10,492                  |
 
 ## Revenue
 
@@ -1362,15 +1377,16 @@ Other operating expense (income), net, consists primarily of the amortization of
 
 Other income (expense), net, is as follows (in millions):
 
-|                                                                        | Year Ended December 31,   | Year Ended December 31,   | Year Ended December 31,   |
-|------------------------------------------------------------------------|---------------------------|---------------------------|---------------------------|
-|                                                                        | 2021                      | 2022                      | 2023                      |
-| Marketable equity securities valuation gains (losses)                  | $ 11,526                  | $ (13,870)                | $ 984                     |
-| Equity warrant valuation gains (losses)                                | 1,315                     | (2,132)                   | 26                        |
-| Upward adjustments relating to equity investments in private companies | 1,866                     | 76                        | 40                        |
-| Foreign currency gains (losses)                                        | (55)                      | (340)                     | 65                        |
-| Other, net                                                             | (19)                      | (540)                     | (177)                     |
-| Total other income (expense), net                                      | $ 14,633                  | $ (16,806)                | $ 938                     |
+
+|                                                                        | Year Ended December 31,                | Year Ended December 31, | Year Ended December 31, |
+| ------------------------------------------------------------------------ | ---------------------------------------- | ------------------------- | ------------------------- |
+|                                                                        | 2021                                   | 2022                    | 2023                    |
+| Marketable equity securities valuation gains (losses)                  | $ 11,526                  | $ (13,870) | $ 984                   |                         |
+| Equity warrant valuation gains (losses)                                | 1,315                                  | (2,132)                 | 26                      |
+| Upward adjustments relating to equity investments in private companies | 1,866                                  | 76                      | 40                      |
+| Foreign currency gains (losses)                                        | (55)                                   | (340)                   | 65                      |
+| Other, net                                                             | (19)                                   | (540)                   | (177)                   |
+| Total other income (expense), net                                      | $ 14,633                  | $ (16,806) | $ 938                   |                         |
 
 <!-- page break -->
 
@@ -1378,19 +1394,21 @@ Included in other income (expense), net in 2022 and 2023 is a marketable equity 
 
 Required summarized financial information of Rivian as disclosed in its most recent SEC filings is as follows (in millions):
 
-|                      | Year Ended December 31, 2021   | Year Ended December 31, 2022   | Nine Months Ended September 30, 2023   |
-|----------------------|--------------------------------|--------------------------------|----------------------------------------|
-| Revenues             | $ 55                           | $ 1,658                        | $ 3,119                                |
-| Gross profit         | (465)                          | (3,123)                        | (1,424)                                |
-| Loss from operations |                                | (4,220) (6,856)                | (4,158)                                |
-| Net loss             |                                | (4,688) (6,752)                | (3,911)                                |
 
-|                           | December 31, 2022   | September 30, 2023   |
-|---------------------------|---------------------|----------------------|
-| Total current assets      | $ 13,130            | $ 12,086             |
-| Total assets              | 17,876              | 16,456               |
-| Total current liabilities | 2,424               | 2,624                |
-| Total liabilities         | 4,077               | 5,904                |
+|                      | Year Ended December 31, 2021             | Year Ended December 31, 2022 | Nine Months Ended September 30, 2023 |
+| ---------------------- | ------------------------------------------ | ------------------------------ | -------------------------------------- |
+| Revenues             | $ 55                           | $ 1,658 | $ 3,119                      |                                      |
+| Gross profit         | (465)                                    | (3,123)                      | (1,424)                              |
+| Loss from operations |                                          | (4,220) (6,856)              | (4,158)                              |
+| Net loss             |                                          | (4,688) (6,752)              | (3,911)                              |
+
+
+|                           | December 31, 2022              | September 30, 2023 |
+| --------------------------- | -------------------------------- | -------------------- |
+| Total current assets      | $ 13,130            | $ 12,086 |                    |
+| Total assets              | 17,876                         | 16,456             |
+| Total current liabilities | 2,424                          | 2,624              |
+| Total liabilities         | 4,077                          | 5,904              |
 
 ## Income Taxes
 
@@ -1548,41 +1566,43 @@ In December 2023, the Financial Accounting Standards Board issued an Accounting 
 
 As of December 31, 2022 and 2023, our cash, cash equivalents, restricted cash, and marketable securities primarily consisted of cash, AAA-rated money market funds, U.S. and foreign government and agency securities, other investment grade securities, and marketable equity securities. Cash equivalents and marketable securities are recorded at fair value. The following table summarizes, by major security type, our cash, cash equivalents, restricted cash, and marketable securities that are measured at fair value on a recurring basis and are categorized using the fair value hierarchy (in millions):
 
-|                                                                        | December 31, 2022      | December 31, 2022      | December 31, 2022       | December 31, 2022       | December 31, 2022          |
-|------------------------------------------------------------------------|------------------------|------------------------|-------------------------|-------------------------|----------------------------|
-|                                                                        | Cost or Amortized Cost | Gross Unrealized Gains | Gross Unrealized Losses | Gross Unrealized Losses | Total Estimated Fair Value |
-| Cash                                                                   | $ 10,666               | $ -                    | $                       | -                       | $ 10,666                   |
-| Level 1 securities:                                                    |                        |                        |                         |                         |                            |
-| Money market funds                                                     | 27,899                 | -                      |                         | -                       | 27,899                     |
-| Equity securities (1)                                                  |                        |                        |                         |                         | 3,709                      |
-| Level 2 securities:                                                    |                        |                        |                         |                         |                            |
-| Foreign government and agency securities                               | 537                    | -                      |                         | (2)                     | 535                        |
-| U.S. government and agency securities                                  | 2,301                  | -                      |                         | (155)                   | 2,146                      |
-| Corporate debt securities                                              | 23,111                 | -                      |                         | (484)                   | 22,627                     |
-| Asset-backed securities                                                | 2,721                  |                        | -                       | (149)                   | 2,572                      |
-| Other debt securities                                                  | 249                    | -                      |                         | (12)                    | 237                        |
-|                                                                        | $ 67,484               | $                      | - $                     | (802)                   | $ 70,391                   |
-| Less: Restricted cash, cash equivalents, and marketable securities (2) |                        |                        |                         |                         | (365)                      |
-| Total cash, cash equivalents, and marketable securities                |                        |                        |                         |                         | $ 70,026                   |
+
+|                                                                        | December 31, 2022            | December 31, 2022                                            | December 31, 2022       | December 31, 2022       | December 31, 2022          |
+| ------------------------------------------------------------------------ | ------------------------------ | -------------------------------------------------------------- | ------------------------- | ------------------------- | ---------------------------- |
+|                                                                        | Cost or Amortized Cost       | Gross Unrealized Gains                                       | Gross Unrealized Losses | Gross Unrealized Losses | Total Estimated Fair Value |
+| Cash                                                                   | $ 10,666               | $ - | $                       | -                       | $ 10,666 |                         |                         |                            |
+| Level 1 securities:                                                    |                              |                                                              |                         |                         |                            |
+| Money market funds                                                     | 27,899                       | -                                                            |                         | -                       | 27,899                     |
+| Equity securities (1)                                                  |                              |                                                              |                         |                         | 3,709                      |
+| Level 2 securities:                                                    |                              |                                                              |                         |                         |                            |
+| Foreign government and agency securities                               | 537                          | -                                                            |                         | (2)                     | 535                        |
+| U.S. government and agency securities                                  | 2,301                        | -                                                            |                         | (155)                   | 2,146                      |
+| Corporate debt securities                                              | 23,111                       | -                                                            |                         | (484)                   | 22,627                     |
+| Asset-backed securities                                                | 2,721                        |                                                              | -                       | (149)                   | 2,572                      |
+| Other debt securities                                                  | 249                          | -                                                            |                         | (12)                    | 237                        |
+|                                                                        | $ 67,484               | $   | - $                     | (802)                   | $ 70,391 |                         |                         |                            |
+| Less: Restricted cash, cash equivalents, and marketable securities (2) |                              |                                                              |                         |                         | (365)                      |
+| Total cash, cash equivalents, and marketable securities                |                              |                                                              |                         |                         | $ 70,026                   |
 
 <!-- page break -->
 
-|                                                                        | December 31, 2023      | December 31, 2023      | December 31, 2023       | December 31, 2023          |
-|------------------------------------------------------------------------|------------------------|------------------------|-------------------------|----------------------------|
-|                                                                        | Cost or Amortized Cost | Gross Unrealized Gains | Gross Unrealized Losses | Total Estimated Fair Value |
-| Cash                                                                   | $ 11,706               | $ -                    | $ -                     | $ 11,706                   |
-| Level 1 securities:                                                    |                        |                        |                         |                            |
-| Money market funds                                                     | 39,160                 | -                      | -                       | 39,160                     |
-| Equity securities (1)                                                  |                        |                        |                         | 4,658                      |
-| Level 2 securities:                                                    |                        |                        |                         |                            |
-| Foreign government and agency securities                               | 505                    | -                      | -                       | 505                        |
-| U.S. government and agency securities                                  | 1,789                  | 1                      | (91)                    | 1,699                      |
-| Corporate debt securities                                              | 27,996                 | -                      | (191)                   | 27,805                     |
-| Asset-backed securities                                                | 1,707                  | -                      | (61)                    | 1,646                      |
-| Other debt securities                                                  | 108                    | -                      | (4)                     | 104                        |
-|                                                                        | $ 82,971               | $ 1                    | $ (347)                 | $ 87,283                   |
-| Less: Restricted cash, cash equivalents, and marketable securities (2) |                        |                        |                         | (503)                      |
-| Total cash, cash equivalents, and marketable securities                |                        |                        |                         | $ 86,780                   |
+
+|                                                                        | December 31, 2023            | December 31, 2023                  | December 31, 2023       | December 31, 2023          |
+| ------------------------------------------------------------------------ | ------------------------------ | ------------------------------------ | ------------------------- | ---------------------------- |
+|                                                                        | Cost or Amortized Cost       | Gross Unrealized Gains             | Gross Unrealized Losses | Total Estimated Fair Value |
+| Cash                                                                   | $ 11,706               | $ - | $ -                     | $ 11,706 |                         |                            |
+| Level 1 securities:                                                    |                              |                                    |                         |                            |
+| Money market funds                                                     | 39,160                       | -                                  | -                       | 39,160                     |
+| Equity securities (1)                                                  |                              |                                    |                         | 4,658                      |
+| Level 2 securities:                                                    |                              |                                    |                         |                            |
+| Foreign government and agency securities                               | 505                          | -                                  | -                       | 505                        |
+| U.S. government and agency securities                                  | 1,789                        | 1                                  | (91)                    | 1,699                      |
+| Corporate debt securities                                              | 27,996                       | -                                  | (191)                   | 27,805                     |
+| Asset-backed securities                                                | 1,707                        | -                                  | (61)                    | 1,646                      |
+| Other debt securities                                                  | 108                          | -                                  | (4)                     | 104                        |
+|                                                                        | $ 82,971               | $ 1 | $ (347)                 | $ 87,283 |                         |                            |
+| Less: Restricted cash, cash equivalents, and marketable securities (2) |                              |                                    |                         | (503)                      |
+| Total cash, cash equivalents, and marketable securities                |                              |                                    |                         | $ 86,780                   |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -1592,21 +1612,23 @@ As of December 31, 2022 and 2023, our cash, cash equivalents, restricted cash, a
 
 The following table summarizes gross gains and gross losses realized on sales of marketable debt securities (in millions):
 
-|                 | Year Ended December 31,   | Year Ended December 31,   | Year Ended December 31,   |
-|-----------------|---------------------------|---------------------------|---------------------------|
-|                 | 2021                      | 2022                      | 2023                      |
-| Realized gains  | $ 85                      | $ 43                      | $ 2                       |
-| Realized losses | 38                        | 341                       | 67                        |
+
+|                 | Year Ended December 31,          | Year Ended December 31, | Year Ended December 31, |
+| ----------------- | ---------------------------------- | ------------------------- | ------------------------- |
+|                 | 2021                             | 2022                    | 2023                    |
+| Realized gains  | $ 85                      | $ 43 | $ 2                     |                         |
+| Realized losses | 38                               | 341                     | 67                      |
 
 The following table summarizes the remaining contractual maturities of our cash equivalents and marketable debt securities as of December 31, 2023 (in millions):
 
-|                                        | Amortized Cost   | Estimated Fair Value   |
-|----------------------------------------|------------------|------------------------|
-| Due within one year                    | $ 65,224         | $ 65,159               |
-| Due after one year through five years  | 4,635            | 4,430                  |
-| Due after five years through ten years | 411              | 394                    |
-| Due after ten years                    | 995              | 936                    |
-| Total                                  | $ 71,265         | $ 70,919               |
+
+|                                        | Amortized Cost              | Estimated Fair Value |
+| ---------------------------------------- | ----------------------------- | ---------------------- |
+| Due within one year                    | $ 65,224         | $ 65,159 |                      |
+| Due after one year through five years  | 4,635                       | 4,430                |
+| Due after five years through ten years | 411                         | 394                  |
+| Due after ten years                    | 995                         | 936                  |
+| Total                                  | $ 71,265         | $ 70,919 |                      |
 
 Actual maturities may differ from the contractual maturities because borrowers may have certain prepayment conditions.
 
@@ -1616,28 +1638,30 @@ Actual maturities may differ from the contractual maturities because borrowers m
 
 The following table provides a reconciliation of the amount of cash, cash equivalents, and restricted cash reported within the consolidated balance sheets to the total of the same such amounts shown in the consolidated statements of cash flows (in millions):
 
-|                                                                                                      | December 31, 2022   | December 31, 2023   |
-|------------------------------------------------------------------------------------------------------|---------------------|---------------------|
-| Cash and cash equivalents                                                                            | $ 53,888            | $ 73,387            |
-| Restricted cash included in accounts receivable, net and other                                       | 358                 | 497                 |
-| Restricted cash included in other assets                                                             | 7                   | 6                   |
-| Total cash, cash equivalents, and restricted cash shown in the consolidated statements of cash flows | $ 54,253            | $ 73,890            |
+
+|                                                                                                      | December 31, 2022              | December 31, 2023 |
+| ------------------------------------------------------------------------------------------------------ | -------------------------------- | ------------------- |
+| Cash and cash equivalents                                                                            | $ 53,888            | $ 73,387 |                   |
+| Restricted cash included in accounts receivable, net and other                                       | 358                            | 497               |
+| Restricted cash included in other assets                                                             | 7                              | 6                 |
+| Total cash, cash equivalents, and restricted cash shown in the consolidated statements of cash flows | $ 54,253            | $ 73,890 |                   |
 
 ## Note 3 - PROPERTY AND EQUIPMENT
 
 Property and equipment, at cost, consisted of the following (in millions):
 
-|                                                     | December 31,   | December 31,   |
-|-----------------------------------------------------|----------------|----------------|
-|                                                     | 2022           | 2023           |
-| Gross property and equipment (1):                   |                |                |
-| Land and buildings                                  | $ 91,650       | $ 105,293      |
-| Equipment                                           | 157,458        | 185,039        |
-| Other assets                                        | 4,602          | 5,116          |
-| Construction in progress                            | 30,020         | 28,840         |
-| Gross property and equipment                        | 283,730        | 324,288        |
-| Total accumulated depreciation and amortization (1) | 97,015         | 120,111        |
-| Total property and equipment, net                   | $ 186,715      | $ 204,177      |
+
+|                                                     | December 31,               | December 31, |
+| ----------------------------------------------------- | ---------------------------- | -------------- |
+|                                                     | 2022                       | 2023         |
+| Gross property and equipment (1):                   |                            |              |
+| Land and buildings                                  | $ 91,650       | $ 105,293 |              |
+| Equipment                                           | 157,458                    | 185,039      |
+| Other assets                                        | 4,602                      | 5,116        |
+| Construction in progress                            | 30,020                     | 28,840       |
+| Gross property and equipment                        | 283,730                    | 324,288      |
+| Total accumulated depreciation and amortization (1) | 97,015                     | 120,111      |
+| Total property and equipment, net                   | $ 186,715      | $ 204,177 |              |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -1653,45 +1677,49 @@ We have entered into non-cancellable operating and finance leases for fulfillmen
 
 Lease cost recognized in our consolidated statements of operations is summarized as follows (in millions):
 
-|                               | Year Ended December 31,   | Year Ended December 31,   | Year Ended December 31,   |
-|-------------------------------|---------------------------|---------------------------|---------------------------|
-|                               | 2021                      | 2022                      | 2023                      |
-| Operating lease cost          | $ 7,199                   | $ 8,847                   | $ 10,550                  |
-| Finance lease cost:           |                           |                           |                           |
-| Amortization of lease assets  | 9,857                     | 6,097                     | 5,899                     |
-| Interest on lease liabilities | 473                       | 361                       | 304                       |
-| Finance lease cost            | 10,330                    | 6,458                     | 6,203                     |
-| Variable lease cost           | 1,556                     | 1,852                     | 2,165                     |
-| Total lease cost              | $ 19,085                  | $ 17,157                  | $ 18,918                  |
+
+|                               | Year Ended December 31,              | Year Ended December 31, | Year Ended December 31, |
+| ------------------------------- | -------------------------------------- | ------------------------- | ------------------------- |
+|                               | 2021                                 | 2022                    | 2023                    |
+| Operating lease cost          | $ 7,199                   | $ 8,847  | $ 10,550                |                         |
+| Finance lease cost:           |                                      |                         |                         |
+| Amortization of lease assets  | 9,857                                | 6,097                   | 5,899                   |
+| Interest on lease liabilities | 473                                  | 361                     | 304                     |
+| Finance lease cost            | 10,330                               | 6,458                   | 6,203                   |
+| Variable lease cost           | 1,556                                | 1,852                   | 2,165                   |
+| Total lease cost              | $ 19,085                  | $ 17,157 | $ 18,918                |                         |
 
 Other information about lease amounts recognized in our consolidated financial statements is as follows:
 
-|                                                          | December 31, 2022   | December 31, 2023   |
-|----------------------------------------------------------|---------------------|---------------------|
-| Weighted-average remaining lease term - operating leases | 11.6 years          | 11.3 years          |
-| Weighted-average remaining lease term - finance leases   | 10.3 years          | 11.9 years          |
-| Weighted-average discount rate - operating leases        | 2.8 %               | 3.3 %               |
-| Weighted-average discount rate - finance leases          | 2.3 %               | 2.7 %               |
+
+|                                                          | December 31, 2022 | December 31, 2023 |
+| ---------------------------------------------------------- | ------------------- | ------------------- |
+| Weighted-average remaining lease term - operating leases | 11.6 years        | 11.3 years        |
+| Weighted-average remaining lease term - finance leases   | 10.3 years        | 11.9 years        |
+| Weighted-average discount rate - operating leases        | 2.8 %             | 3.3 %             |
+| Weighted-average discount rate - finance leases          | 2.3 %             | 2.7 %             |
 
 Our lease liabilities were as follows (in millions):
 
-|                                            | December 31, 2022   | December 31, 2022   | December 31, 2022   |
-|--------------------------------------------|---------------------|---------------------|---------------------|
-|                                            | Operating Leases    | Finance Leases      | Total               |
-| Gross lease liabilities                    | $ 81,273            | $ 18,019            | $ 99,292            |
-| Less: imputed interest                     | (12,233)            | (2,236)             | (14,469)            |
-| Present value of lease liabilities         | 69,040              | 15,783              | 84,823              |
-| Less: current portion of lease liabilities | (7,458)             | (4,397)             | (11,855)            |
-| Total long-term lease liabilities          | $ 61,582            | $ 11,386            | $ 72,968            |
 
-|                                            | December 31, 2023   | December 31, 2023   | December 31, 2023   |
-|--------------------------------------------|---------------------|---------------------|---------------------|
-|                                            | Operating Leases    | Finance Leases      | Total               |
-| Gross lease liabilities                    | $ 90,777            | $ 14,106            | $ 104,883           |
-| Less: imputed interest                     | (15,138)            | (1,997)             | (17,135)            |
-| Present value of lease liabilities         | 75,639              | 12,109              | 87,748              |
-| Less: current portion of lease liabilities | (8,419)             | (2,032)             | (10,451)            |
-| Total long-term lease liabilities          | $ 67,220            | $ 10,077            | $ 77,297            |
+|                                            | December 31, 2022              | December 31, 2022 | December 31, 2022 |
+| -------------------------------------------- | -------------------------------- | ------------------- | ------------------- |
+|                                            | Operating Leases               | Finance Leases    | Total             |
+| Gross lease liabilities                    | $ 81,273            | $ 18,019 | $ 99,292          |                   |
+| Less: imputed interest                     | (12,233)                       | (2,236)           | (14,469)          |
+| Present value of lease liabilities         | 69,040                         | 15,783            | 84,823            |
+| Less: current portion of lease liabilities | (7,458)                        | (4,397)           | (11,855)          |
+| Total long-term lease liabilities          | $ 61,582            | $ 11,386 | $ 72,968          |                   |
+
+
+|                                            | December 31, 2023              | December 31, 2023 | December 31, 2023 |
+| -------------------------------------------- | -------------------------------- | ------------------- | ------------------- |
+|                                            | Operating Leases               | Finance Leases    | Total             |
+| Gross lease liabilities                    | $ 90,777            | $ 14,106 | $ 104,883         |                   |
+| Less: imputed interest                     | (15,138)                       | (1,997)           | (17,135)          |
+| Present value of lease liabilities         | 75,639                         | 12,109            | 87,748            |
+| Less: current portion of lease liabilities | (8,419)                        | (2,032)           | (10,451)          |
+| Total long-term lease liabilities          | $ 67,220            | $ 10,077 | $ 77,297          |                   |
 
 <!-- page break -->
 
@@ -1721,15 +1749,16 @@ In addition, in August 2022, we entered into an agreement to acquire iRobot Corp
 
 The goodwill of the acquired companies is primarily related to expected improvements in technology performance and functionality, as well as sales growth from future product and service offerings and new customers, together with certain intangible assets that do not qualify for separate recognition. The goodwill of the acquired companies is generally not deductible for tax purposes. The following summarizes our goodwill activity in 2022 and 2023 by segment (in millions):
 
-|                              | North America   | International   | AWS     | Consolidated   |
-|------------------------------|-----------------|-----------------|---------|----------------|
-| Goodwill - January 1, 2022   | $ 12,758        | $ 1,327         | $ 1,286 | $ 15,371       |
-| New acquisitions             | 3,943           | 1,054           | -       | 4,997          |
-| Other adjustments (1)        | (80)            | 30              | (30)    | (80)           |
-| Goodwill - December 31, 2022 | 16,621          | 2,411           | 1,256   | 20,288         |
-| New acquisitions             | 2,494           | -               | -       | 2,494          |
-| Other adjustments (1)        | 11              | 1               | (5)     | 7              |
-| Goodwill - December 31, 2023 | $ 19,126        | $ 2,412         | $ 1,251 | $ 22,789       |
+
+|                              | North America             | International      | AWS   | Consolidated |
+| ------------------------------ | --------------------------- | -------------------- | ------- | -------------- |
+| Goodwill - January 1, 2022   | $ 12,758        | $ 1,327 | $ 1,286 | $ 15,371 |       |              |
+| New acquisitions             | 3,943                     | 1,054              | -     | 4,997        |
+| Other adjustments (1)        | (80)                      | 30                 | (30)  | (80)         |
+| Goodwill - December 31, 2022 | 16,621                    | 2,411              | 1,256 | 20,288       |
+| New acquisitions             | 2,494                     | -                  | -     | 2,494        |
+| Other adjustments (1)        | 11                        | 1                  | (5)   | 7            |
+| Goodwill - December 31, 2023 | $ 19,126        | $ 2,412 | $ 1,251 | $ 22,789 |       |              |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -1741,18 +1770,19 @@ The goodwill of the acquired companies is primarily related to expected improvem
 
 Acquired identifiable intangible assets are valued primarily by using discounted cash flows. These assets are included within 'Other assets' on our consolidated balance sheets and consist of the following (in millions):
 
-|                                      | December 31,                    | December 31,                 | December 31,              | December 31,                    | December 31,                 | December 31,              | December 31,                    |
-|--------------------------------------|---------------------------------|------------------------------|---------------------------|---------------------------------|------------------------------|---------------------------|---------------------------------|
-|                                      | 2022                            | 2022                         | 2022                      | 2023                            | 2023                         | 2023                      | 2023                            |
-|                                      | Acquired Intangibles, Gross (1) | Accumulated Amortization (1) | Acquired Intangibles, Net | Acquired Intangibles, Gross (1) | Accumulated Amortization (1) | Acquired Intangibles, Net | Weighted Average Life Remaining |
-| Finite-lived intangible assets (2):  |                                 |                              |                           |                                 |                              |                           |                                 |
-| Marketing-related                    | $ 2,407                         | $ (601)                      | $ 1,806                   | $ 2,643                         | $ (738)                      | $ 1,905                   | 17.5                            |
-| Contract-based                       | 3,661                           | (813)                        | 2,848                     | 4,800                           | (1,129)                      | 3,671                     | 11.7                            |
-| Technology- and content- based       | 883                             | (643)                        | 240                       | 743                             | (340)                        | 403                       | 5.1                             |
-| Customer-related                     | 184                             | (128)                        | 56                        | 749                             | (188)                        | 561                       | 6.6                             |
-| Total finite-lived intangible assets | $ 7,135                         | $ (2,185)                    | $ 4,950                   | $ 8,935                         | $ (2,395)                    | $ 6,540                   | 12.5                            |
-| IPR&D and other (3)                  | $ 1,147                         |                              | $ 1,147                   | $ 1,147                         |                              | $ 1,147                   |                                 |
-| Total acquired intangibles $         | 8,282                           | $ (2,185)                    | $ 6,097                   | $ 10,082                        | $ (2,395)                    | $ 7,687                   |                                 |
+
+|                                                                                    | December 31,                                                             | December 31,                                                             | December 31,                           | December 31,                    | December 31,                 | December 31,              | December 31,                    |
+| ------------------------------------------------------------------------------------ | -------------------------------------------------------------------------- | -------------------------------------------------------------------------- | ---------------------------------------- | --------------------------------- | ------------------------------ | --------------------------- | --------------------------------- |
+|                                                                                    | 2022                                                                     | 2022                                                                     | 2022                                   | 2023                            | 2023                         | 2023                      | 2023                            |
+|                                                                                    | Acquired Intangibles, Gross (1)                                          | Accumulated Amortization (1)                                             | Acquired Intangibles, Net              | Acquired Intangibles, Gross (1) | Accumulated Amortization (1) | Acquired Intangibles, Net | Weighted Average Life Remaining |
+| Finite-lived intangible assets (2):                                                |                                                                          |                                                                          |                                        |                                 |                              |                           |                                 |
+| Marketing-related                                                                  | $ 2,407                         | $ (601)                                | $ 1,806                   | $ 2,643                                      | $ (738)                      | $ 1,905 | 17.5                            |                              |                           |                                 |
+| Contract-based                                                                     | 3,661                                                                    | (813)                                                                    | 2,848                                  | 4,800                           | (1,129)                      | 3,671                     | 11.7                            |
+| Technology- and content- based                                                     | 883                                                                      | (643)                                                                    | 240                                    | 743                             | (340)                        | 403                       | 5.1                             |
+| Customer-related                                                                   | 184                                                                      | (128)                                                                    | 56                                     | 749                             | (188)                        | 561                       | 6.6                             |
+| Total finite-lived intangible assets                                               | $ 7,135                         | $ (2,185)                              | $ 4,950                   | $ 8,935                                      | $ (2,395)                    | $ 6,540 | 12.5                            |                              |                           |                                 |
+| IPR&D and other (3)                                                                | $ 1,147                         |                              | $ 1,147 | $ 1,147                         |                              | $ 1,147 |                                        |                                 |                              |                           |                                 |
+| Total acquired intangibles $         | 8,282                           | $ (2,185) | $ 6,097                   | $ 10,082                                     | $ (2,395)                    | $ 7,687                                   |                                        |                                 |                              |                           |                                 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -1764,15 +1794,16 @@ Acquired identifiable intangible assets are valued primarily by using discounted
 
 Amortization expense for acquired finite-lived intangibles was $512 million, $604 million, and $706 million in 2021, 2022, and 2023. Expected future amortization expense of acquired finite-lived intangible assets as of December 31, 2023 is as follows (in millions):
 
-| Year Ended December 31,   |         |
-|---------------------------|---------|
-| 2024                      | $ 715   |
-| 2025                      | 631     |
-| 2026                      | 563     |
-| 2027                      | 552     |
-| 2028                      | 534     |
-| Thereafter                | 3,545   |
-|                           | $ 6,540 |
+
+| Year Ended December 31, |         |
+| ------------------------- | --------- |
+| 2024                    | $ 715   |
+| 2025                    | 631     |
+| 2026                    | 563     |
+| 2027                    | 552     |
+| 2028                    | 534     |
+| Thereafter              | 3,545   |
+|                         | $ 6,540 |
 
 <!-- page break -->
 
@@ -1780,19 +1811,20 @@ Amortization expense for acquired finite-lived intangibles was $512 million, $60
 
 As of December 31, 2023, we had $66.5 billion of unsecured senior notes outstanding (the 'Notes') and $682 million of borrowings under our secured revolving credit facility. Our total long-term debt obligations are as follows (in millions):
 
-|                                              | Maturities (1)   | Stated Interest Rates   | Effective Interest Rates   | December 31, 2022   | December 31, 2023   |
-|----------------------------------------------|------------------|-------------------------|----------------------------|---------------------|---------------------|
-| 2014 Notes issuance of $6.0 billion          | 2024 - 2044      | 3.80% - 4.95%           | 3.90% - 5.12%              | 4,000               | 4,000               |
-| 2017 Notes issuance of $17.0 billion         | 2024 - 2057      | 2.80% - 5.20%           | 2.95% - 4.33%              | 16,000              | 15,000              |
-| 2020 Notes issuance of $10.0 billion         | 2025 - 2060      | 0.80% - 2.70%           | 0.88% - 2.77%              | 10,000              | 9,000               |
-| 2021 Notes issuance of $18.5 billion         | 2024 - 2061      | 0.45% - 3.25%           | 0.57% - 3.31%              | 18,500              | 17,500              |
-| April 2022 Notes issuance of $12.8 billion   | 2024 - 2062      | 2.73% - 4.10%           | 2.83% - 4.15%              | 12,750              | 12,750              |
-| December 2022 Notes issuance of $8.3 billion | 2024 - 2032      | 4.55% - 4.70%           | 4.61% - 4.83%              | 8,250               | 8,250               |
-| Credit Facility                              |                  |                         |                            | 1,042               | 682                 |
-| Total face value of long-term debt           |                  |                         |                            | 70,542              | 67,182              |
-| Unamortized discount and issuance costs, net |                  |                         |                            | (393)               | (374)               |
-| Less: current portion of long-term debt      |                  |                         |                            | (2,999)             | (8,494)             |
-| Long-term debt                               |                  |                         |                            | $ 67,150            | $ 58,314            |
+
+|                                              | Maturities (1) | Stated Interest Rates | Effective Interest Rates | December 31, 2022              | December 31, 2023 |
+| ---------------------------------------------- | ---------------- | ----------------------- | -------------------------- | -------------------------------- | ------------------- |
+| 2014 Notes issuance of $6.0 billion          | 2024 - 2044    | 3.80% - 4.95%         | 3.90% - 5.12%            | 4,000                          | 4,000             |
+| 2017 Notes issuance of $17.0 billion         | 2024 - 2057    | 2.80% - 5.20%         | 2.95% - 4.33%            | 16,000                         | 15,000            |
+| 2020 Notes issuance of $10.0 billion         | 2025 - 2060    | 0.80% - 2.70%         | 0.88% - 2.77%            | 10,000                         | 9,000             |
+| 2021 Notes issuance of $18.5 billion         | 2024 - 2061    | 0.45% - 3.25%         | 0.57% - 3.31%            | 18,500                         | 17,500            |
+| April 2022 Notes issuance of $12.8 billion   | 2024 - 2062    | 2.73% - 4.10%         | 2.83% - 4.15%            | 12,750                         | 12,750            |
+| December 2022 Notes issuance of $8.3 billion | 2024 - 2032    | 4.55% - 4.70%         | 4.61% - 4.83%            | 8,250                          | 8,250             |
+| Credit Facility                              |                |                       |                          | 1,042                          | 682               |
+| Total face value of long-term debt           |                |                       |                          | 70,542                         | 67,182            |
+| Unamortized discount and issuance costs, net |                |                       |                          | (393)                          | (374)             |
+| Less: current portion of long-term debt      |                |                       |                          | (2,999)                        | (8,494)           |
+| Long-term debt                               |                |                       |                          | $ 67,150            | $ 58,314 |                   |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -1804,15 +1836,16 @@ We have a $1.5 billion secured revolving credit facility with a lender that is s
 
 As of December 31, 2023, future principal payments for our total long-term debt were as follows (in millions):
 
-| Year Ended December 31,   |          |
-|---------------------------|----------|
-| 2024                      | $ 8,500  |
-| 2025                      | 5,286    |
-| 2026                      | 3,146    |
-| 2027                      | 8,750    |
-| 2028                      | 2,250    |
-| Thereafter                | 39,250   |
-|                           | $ 67,182 |
+
+| Year Ended December 31, |          |
+| ------------------------- | ---------- |
+| 2024                    | $ 8,500  |
+| 2025                    | 5,286    |
+| 2026                    | 3,146    |
+| 2027                    | 8,750    |
+| 2028                    | 2,250    |
+| Thereafter              | 39,250   |
+|                         | $ 67,182 |
 
 In January 2023, we entered into an $8.0 billion unsecured 364-day term loan with a syndicate of lenders (the 'Term Loan'), maturing in January 2024 and bearing interest at the Secured Overnight Financing Rate specified in the Term Loan plus 0.75%. The Term Loan was classified as short-term debt and included within 'Accrued expenses and other' on our consolidated balance sheets. As of December 31, 2023, the entire amount of the Term Loan has been repaid.
 
@@ -1834,17 +1867,18 @@ We also utilize other short-term credit facilities for working capital purposes.
 
 The following summarizes our principal contractual commitments, excluding open orders for purchases that support normal operations and are generally cancellable, as of December 31, 2023 (in millions):
 
-|                                               | Year Ended December 31,   | Year Ended December 31,   | Year Ended December 31,   | Year Ended December 31,   | Year Ended December 31,   |            |           |
-|-----------------------------------------------|---------------------------|---------------------------|---------------------------|---------------------------|---------------------------|------------|-----------|
-|                                               | 2024                      | 2025                      | 2026                      | 2027                      | 2028                      | Thereafter | Total     |
-| Long-term debt principal and interest         | $ 10,616                  | $ 7,175                   | $ 4,858                   | $ 10,404                  | $ 3,643                   | $ 60,176   | $ 96,872  |
-| Operating lease liabilities                   | 11,229                    | 9,922                     | 9,156                     | 8,321                     | 7,546                     | 44,603     | 90,777    |
-| Finance lease liabilities, including interest | 2,292                     | 1,471                     | 1,369                     | 1,123                     | 1,022                     | 6,829      | 14,106    |
-| Financing obligations, including interest (1) | 469                       | 462                       | 468                       | 476                       | 484                       | 6,282      | 8,641     |
-| Leases not yet commenced                      | 2,034                     | 2,620                     | 2,836                     | 2,852                     | 2,979                     | 24,860     | 38,181    |
-| Unconditional purchase obligations (2)        | 9,432                     | 7,823                     | 5,901                     | 4,463                     | 1,912                     | 5,953      | 35,484    |
-| Other commitments (3)                         | 3,273                     | 1,390                     | 1,125                     | 759                       | 680                       | 9,121      | 16,348    |
-| Total commitments                             | $ 39,345                  | $ 30,863                  | $ 25,713                  | $ 28,398                  | $ 18,266                  | $ 157,824  | $ 300,409 |
+
+|                                               | Year Ended December 31,              | Year Ended December 31,              | Year Ended December 31,               | Year Ended December 31, | Year Ended December 31, |            |        |
+| ----------------------------------------------- | -------------------------------------- | -------------------------------------- | --------------------------------------- | ------------------------- | ------------------------- | ------------ | -------- |
+|                                               | 2024                                 | 2025                                 | 2026                                  | 2027                    | 2028                    | Thereafter | Total  |
+| Long-term debt principal and interest         | $ 10,616                  | $ 7,175  | $ 4,858                   | $ 10,404 | $ 3,643                   | $ 60,176  | $ 96,872                |                         |            |        |
+| Operating lease liabilities                   | 11,229                               | 9,922                                | 9,156                                 | 8,321                   | 7,546                   | 44,603     | 90,777 |
+| Finance lease liabilities, including interest | 2,292                                | 1,471                                | 1,369                                 | 1,123                   | 1,022                   | 6,829      | 14,106 |
+| Financing obligations, including interest (1) | 469                                  | 462                                  | 468                                   | 476                     | 484                     | 6,282      | 8,641  |
+| Leases not yet commenced                      | 2,034                                | 2,620                                | 2,836                                 | 2,852                   | 2,979                   | 24,860     | 38,181 |
+| Unconditional purchase obligations (2)        | 9,432                                | 7,823                                | 5,901                                 | 4,463                   | 1,912                   | 5,953      | 35,484 |
+| Other commitments (3)                         | 3,273                                | 1,390                                | 1,125                                 | 759                     | 680                     | 9,121      | 16,348 |
+| Total commitments                             | $ 39,345                  | $ 30,863 | $ 25,713                  | $ 28,398 | $ 18,266                  | $ 157,824 | $ 300,409               |                         |            |        |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -1924,15 +1958,16 @@ Employees vest in restricted stock unit awards over the corresponding service te
 
 Stock-based compensation expense is as follows (in millions):
 
-|                                            | Year Ended December 31,   | Year Ended December 31,   | Year Ended December 31,   |
-|--------------------------------------------|---------------------------|---------------------------|---------------------------|
-|                                            | 2021                      | 2022                      | 2023                      |
-| Cost of sales                              | $ 540                     | $ 757                     | $ 836                     |
-| Fulfillment                                | 1,946                     | 2,745                     | 3,090                     |
-| Technology and infrastructure              | 6,645                     | 10,621                    | 13,434                    |
-| Sales and marketing                        | 2,530                     | 3,875                     | 4,623                     |
-| General and administrative                 | 1,096                     | 1,623                     | 2,040                     |
-| Total stock-based compensation expense (1) | $ 12,757                  | $ 19,621                  | $ 24,023                  |
+
+|                                            | Year Ended December 31,              | Year Ended December 31, | Year Ended December 31, |
+| -------------------------------------------- | -------------------------------------- | ------------------------- | ------------------------- |
+|                                            | 2021                                 | 2022                    | 2023                    |
+| Cost of sales                              | $ 540                     | $ 757    | $ 836                   |                         |
+| Fulfillment                                | 1,946                                | 2,745                   | 3,090                   |
+| Technology and infrastructure              | 6,645                                | 10,621                  | 13,434                  |
+| Sales and marketing                        | 2,530                                | 3,875                   | 4,623                   |
+| General and administrative                 | 1,096                                | 1,623                   | 2,040                   |
+| Total stock-based compensation expense (1) | $ 12,757                  | $ 19,621 | $ 24,023                |                         |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -1942,28 +1977,30 @@ Stock-based compensation expense is as follows (in millions):
 
 The following table summarizes our restricted stock unit activity (in millions):
 
-|                                     | Number of Units   | Weighted Average Grant-Date Fair Value   |
-|-------------------------------------|-------------------|------------------------------------------|
-| Outstanding as of January 1, 2021   | 303.3             | $ 100                                    |
-| Units granted                       | 127.3             | 167                                      |
-| Units vested                        | (108.4)           | 85                                       |
-| Units forfeited                     | (42.3)            | 116                                      |
-| Outstanding as of December 31, 2021 | 279.9             | 134                                      |
-| Units granted                       | 262.8             | 142                                      |
-| Units vested                        | (113.3)           | 114                                      |
-| Units forfeited                     | (45.0)            | 143                                      |
-| Outstanding as of December 31, 2022 | 384.4             | 144                                      |
-| Units granted                       | 218.1             | 106                                      |
-| Units vested                        | (139.9)           | 143                                      |
-| Units forfeited                     | (56.8)            | 135                                      |
-| Outstanding as of December 31, 2023 | 405.8             | 125                                      |
+
+|                                     | Number of Units | Weighted Average Grant-Date Fair Value |
+| ------------------------------------- | ----------------- | ---------------------------------------- |
+| Outstanding as of January 1, 2021   | 303.3           | $ 100                                  |
+| Units granted                       | 127.3           | 167                                    |
+| Units vested                        | (108.4)         | 85                                     |
+| Units forfeited                     | (42.3)          | 116                                    |
+| Outstanding as of December 31, 2021 | 279.9           | 134                                    |
+| Units granted                       | 262.8           | 142                                    |
+| Units vested                        | (113.3)         | 114                                    |
+| Units forfeited                     | (45.0)          | 143                                    |
+| Outstanding as of December 31, 2022 | 384.4           | 144                                    |
+| Units granted                       | 218.1           | 106                                    |
+| Units vested                        | (139.9)         | 143                                    |
+| Units forfeited                     | (56.8)          | 135                                    |
+| Outstanding as of December 31, 2023 | 405.8           | 125                                    |
 
 Scheduled vesting for outstanding restricted stock units as of December 31, 2023, is as follows (in millions):
 
-|                                            |   Year Ended |   Year Ended |   Year Ended |   Year Ended |   Year Ended |            |       |
-|--------------------------------------------|--------------|--------------|--------------|--------------|--------------|------------|-------|
-|                                            |         2024 |         2025 |         2026 |         2027 |         2028 | Thereafter | Total |
-| Scheduled vesting - restricted stock units |        218.3 |        124.6 |         48.7 |         11.2 |          1.3 | 1.7        | 405.8 |
+
+|                                            | Year Ended | Year Ended | Year Ended | Year Ended | Year Ended |            |       |
+| -------------------------------------------- | ------------ | ------------ | ------------ | ------------ | ------------ | ------------ | ------- |
+|                                            | 2024       | 2025       | 2026       | 2027       | 2028       | Thereafter | Total |
+| Scheduled vesting - restricted stock units | 218.3      | 124.6      | 48.7       | 11.2       | 1.3        | 1.7        | 405.8 |
 
 As of December 31, 2023, there was $18.3 billion of net unrecognized compensation cost related to unvested stock-based compensation arrangements. This compensation is recognized on an accelerated basis with more than half of the compensation expected to be expensed in the next twelve months, and has a remaining weighted-average recognition period of 0.9 years. The estimated forfeiture rate as of December 31, 2021, 2022, and 2023 was 26.5%, 26.5%, and 26.1%.
 
@@ -1983,46 +2020,49 @@ Certain foreign subsidiary earnings and losses are subject to current U.S. taxat
 
 The components of the provision (benefit) for income taxes, net are as follows (in millions):
 
-|                                           | Year Ended December 31,   | Year Ended December 31,   | Year Ended December 31,   |
-|-------------------------------------------|---------------------------|---------------------------|---------------------------|
-|                                           | 2021                      | 2022                      | 2023                      |
-| U.S. Federal:                             |                           |                           |                           |
-| Current                                   | $ 2,129                   | $ 2,175                   | $ 8,652                   |
-| Deferred                                  | 155                       | (6,686)                   | (5,505)                   |
-| Total                                     | 2,284                     | (4,511)                   | 3,147                     |
-| U.S. State:                               |                           |                           |                           |
-| Current                                   | 763                       | 1,074                     | 2,158                     |
-| Deferred                                  | (178)                     | (1,302)                   | (498)                     |
-| Total                                     | 585                       | (228)                     | 1,660                     |
-| International:                            |                           |                           |                           |
-| Current                                   | 2,209                     | 1,682                     | 2,186                     |
-| Deferred                                  | (287)                     | (160)                     | 127                       |
-| Total                                     | 1,922                     | 1,522                     | 2,313                     |
-| Provision (benefit) for income taxes, net | $ 4,791                   | $ (3,217)                 | $ 7,120                   |
+
+|                                           | Year Ended December 31,               | Year Ended December 31, | Year Ended December 31, |
+| ------------------------------------------- | --------------------------------------- | ------------------------- | ------------------------- |
+|                                           | 2021                                  | 2022                    | 2023                    |
+| U.S. Federal:                             |                                       |                         |                         |
+| Current                                   | $ 2,129                   | $ 2,175   | $ 8,652                 |                         |
+| Deferred                                  | 155                                   | (6,686)                 | (5,505)                 |
+| Total                                     | 2,284                                 | (4,511)                 | 3,147                   |
+| U.S. State:                               |                                       |                         |                         |
+| Current                                   | 763                                   | 1,074                   | 2,158                   |
+| Deferred                                  | (178)                                 | (1,302)                 | (498)                   |
+| Total                                     | 585                                   | (228)                   | 1,660                   |
+| International:                            |                                       |                         |                         |
+| Current                                   | 2,209                                 | 1,682                   | 2,186                   |
+| Deferred                                  | (287)                                 | (160)                   | 127                     |
+| Total                                     | 1,922                                 | 1,522                   | 2,313                   |
+| Provision (benefit) for income taxes, net | $ 4,791                   | $ (3,217) | $ 7,120                 |                         |
 
 U.S. and international components of income (loss) before income taxes are as follows (in millions):
 
-|                                   | Year Ended December 31,   | Year Ended December 31,   | Year Ended December 31,   |
-|-----------------------------------|---------------------------|---------------------------|---------------------------|
-|                                   | 2021                      | 2022                      | 2023                      |
-| U.S.                              | $ 35,879                  | $ (8,225)                 | $ 32,328                  |
-| International                     | 2,272                     | 2,289                     | 5,229                     |
-| Income (loss) before income taxes | $ 38,151                  | $ (5,936)                 | $ 37,557                  |
+
+|                                   | Year Ended December 31,               | Year Ended December 31, | Year Ended December 31, |
+| ----------------------------------- | --------------------------------------- | ------------------------- | ------------------------- |
+|                                   | 2021                                  | 2022                    | 2023                    |
+| U.S.                              | $ 35,879                  | $ (8,225) | $ 32,328                |                         |
+| International                     | 2,272                                 | 2,289                   | 5,229                   |
+| Income (loss) before income taxes | $ 38,151                  | $ (5,936) | $ 37,557                |                         |
 
 The items accounting for differences between income taxes computed at the federal statutory rate and the provision (benefit) recorded for income taxes are as follows (in millions):
 
-|                                                     | Year Ended December 31,   | Year Ended December 31,   | Year Ended December 31,   |
-|-----------------------------------------------------|---------------------------|---------------------------|---------------------------|
-|                                                     | 2021                      | 2022                      | 2023                      |
-| Income taxes computed at the federal statutory rate | $ 8,012                   | $ (1,246)                 | $ 7,887                   |
-| Effect of:                                          |                           |                           |                           |
-| Tax impact of foreign earnings and losses           | (1,349)                   | (370)                     | 594                       |
-| State taxes, net of federal benefits                | 465                       | (173)                     | 1,307                     |
-| Tax credits                                         | (1,136)                   | (1,006)                   | (2,362)                   |
-| Stock-based compensation (1)                        | (1,094)                   | 612                       | 1,047                     |
-| Foreign income deduction (2)                        | (301)                     | (1,258)                   | (1,429)                   |
-| Other, net                                          | 194                       | 224                       | 76                        |
-| Total                                               | $ 4,791                   | $ (3,217)                 | $ 7,120                   |
+
+|                                                     | Year Ended December 31,               | Year Ended December 31, | Year Ended December 31, |
+| ----------------------------------------------------- | --------------------------------------- | ------------------------- | ------------------------- |
+|                                                     | 2021                                  | 2022                    | 2023                    |
+| Income taxes computed at the federal statutory rate | $ 8,012                   | $ (1,246) | $ 7,887                 |                         |
+| Effect of:                                          |                                       |                         |                         |
+| Tax impact of foreign earnings and losses           | (1,349)                               | (370)                   | 594                     |
+| State taxes, net of federal benefits                | 465                                   | (173)                   | 1,307                   |
+| Tax credits                                         | (1,136)                               | (1,006)                 | (2,362)                 |
+| Stock-based compensation (1)                        | (1,094)                               | 612                     | 1,047                   |
+| Foreign income deduction (2)                        | (301)                                 | (1,258)                 | (1,429)                 |
+| Other, net                                          | 194                                   | 224                     | 76                      |
+| Total                                               | $ 4,791                   | $ (3,217) | $ 7,120                 |                         |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -2040,27 +2080,28 @@ We intend to invest substantially all of our foreign subsidiary earnings, as wel
 
 Deferred income tax assets and liabilities are as follows (in millions):
 
-|                                                                    | December 31,   | December 31,   |
-|--------------------------------------------------------------------|----------------|----------------|
-|                                                                    | 2022           | 2023           |
-| Deferred tax assets (1):                                           |                |                |
-| Loss carryforwards U.S. - Federal/States                           | 386            | 610            |
-| Loss carryforwards - Foreign                                       | 2,831          | 2,796          |
-| Accrued liabilities, reserves, and other expenses                  | 3,280          | 3,751          |
-| Stock-based compensation                                           | 4,295          | 5,279          |
-| Depreciation and amortization                                      | 1,009          | 1,114          |
-| Operating lease liabilities                                        | 18,285         | 19,922         |
-| Capitalized research and development                               | 6,824          | 14,800         |
-| Other items                                                        | 1,023          | 745            |
-| Tax credits                                                        | 950            | 1,582          |
-| Total gross deferred tax assets                                    | 38,883         | 50,599         |
-| Less valuation allowances (2)                                      | (4,374)        | (4,811)        |
-| Deferred tax assets, net of valuation allowances                   | 34,509         | 45,788         |
-| Deferred tax liabilities:                                          |                |                |
-| Depreciation and amortization                                      | (9,039)        | (12,454)       |
-| Operating lease assets                                             | (17,140)       | (18,648)       |
-| Other items                                                        | (817)          | (1,489)        |
-| Net deferred tax assets (liabilities), net of valuation allowances | $ 7,513        | $ 13,197       |
+
+|                                                                    | December 31,              | December 31, |
+| -------------------------------------------------------------------- | --------------------------- | -------------- |
+|                                                                    | 2022                      | 2023         |
+| Deferred tax assets (1):                                           |                           |              |
+| Loss carryforwards U.S. - Federal/States                           | 386                       | 610          |
+| Loss carryforwards - Foreign                                       | 2,831                     | 2,796        |
+| Accrued liabilities, reserves, and other expenses                  | 3,280                     | 3,751        |
+| Stock-based compensation                                           | 4,295                     | 5,279        |
+| Depreciation and amortization                                      | 1,009                     | 1,114        |
+| Operating lease liabilities                                        | 18,285                    | 19,922       |
+| Capitalized research and development                               | 6,824                     | 14,800       |
+| Other items                                                        | 1,023                     | 745          |
+| Tax credits                                                        | 950                       | 1,582        |
+| Total gross deferred tax assets                                    | 38,883                    | 50,599       |
+| Less valuation allowances (2)                                      | (4,374)                   | (4,811)      |
+| Deferred tax assets, net of valuation allowances                   | 34,509                    | 45,788       |
+| Deferred tax liabilities:                                          |                           |              |
+| Depreciation and amortization                                      | (9,039)                   | (12,454)     |
+| Operating lease assets                                             | (17,140)                  | (18,648)     |
+| Other items                                                        | (817)                     | (1,489)      |
+| Net deferred tax assets (liabilities), net of valuation allowances | $ 7,513        | $ 13,197 |              |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -2078,16 +2119,17 @@ We are subject to income taxes in the U.S. (federal and state) and numerous fore
 
 The reconciliation of our income tax contingencies is as follows (in millions):
 
-|                                                   | December 31,   | December 31,   | December 31,   |
-|---------------------------------------------------|----------------|----------------|----------------|
-|                                                   | 2021           | 2022           | 2023           |
-| Gross tax contingencies - January 1               | $ 2,820        | $ 3,242        | $ 4,002        |
-| Gross increases to tax positions in prior periods | 403            | 274            | 440            |
-| Gross decreases to tax positions in prior periods | (354)          | (172)          | (38)           |
-| Gross increases to current period tax positions   | 507            | 706            | 1,009          |
-| Settlements with tax authorities                  | (60)           | (20)           | (106)          |
-| Lapse of statute of limitations                   | (74)           | (28)           | (79)           |
-| Gross tax contingencies - December 31 (1)         | $ 3,242        | $ 4,002        | $ 5,228        |
+
+|                                                   | December 31,             | December 31, | December 31, |
+| --------------------------------------------------- | -------------------------- | -------------- | -------------- |
+|                                                   | 2021                     | 2022         | 2023         |
+| Gross tax contingencies - January 1               | $ 2,820        | $ 3,242 | $ 4,002      |              |
+| Gross increases to tax positions in prior periods | 403                      | 274          | 440          |
+| Gross decreases to tax positions in prior periods | (354)                    | (172)        | (38)         |
+| Gross increases to current period tax positions   | 507                      | 706          | 1,009        |
+| Settlements with tax authorities                  | (60)                     | (20)         | (106)        |
+| Lapse of statute of limitations                   | (74)                     | (28)         | (79)         |
+| Gross tax contingencies - December 31 (1)         | $ 3,242        | $ 4,002 | $ 5,228      |              |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -2127,46 +2169,48 @@ The AWS segment consists of amounts earned from global sales of compute, storage
 
 Information on reportable segments and reconciliation to consolidated net income (loss) is as follows (in millions):
 
-|                                               | Year Ended December 31,   | Year Ended December 31,   | Year Ended December 31,   |
-|-----------------------------------------------|---------------------------|---------------------------|---------------------------|
-|                                               | 2021                      | 2022                      | 2023                      |
-| North America                                 |                           |                           |                           |
-| Net sales                                     | $ 279,833                 | $ 315,880                 | $ 352,828                 |
-| Operating expenses                            | 272,562                   | 318,727                   | 337,951                   |
-| Operating income (loss)                       | $ 7,271                   | $ (2,847)                 | $ 14,877                  |
-| International                                 |                           |                           |                           |
-| Net sales                                     | $ 127,787                 | $ 118,007                 | $ 131,200                 |
-| Operating expenses                            | 128,711                   | 125,753                   | 133,856                   |
-| Operating loss                                | $ (924)                   | $ (7,746)                 | $ (2,656)                 |
-| AWS                                           |                           |                           |                           |
-| Net sales                                     | $ 62,202                  | $ 80,096                  | $ 90,757                  |
-| Operating expenses                            | 43,670                    | 57,255                    | 66,126                    |
-| Operating income                              | $ 18,532                  | $ 22,841                  | $ 24,631                  |
-| Consolidated                                  |                           |                           |                           |
-| Net sales                                     | $ 469,822                 | $ 513,983                 | $ 574,785                 |
-| Operating expenses                            | 444,943                   | 501,735                   | 537,933                   |
-| Operating income                              | 24,879                    | 12,248                    | 36,852                    |
-| Total non-operating income (expense)          | 13,272                    | (18,184)                  | 705                       |
-| Benefit (provision) for income taxes          | (4,791)                   | 3,217                     | (7,120)                   |
-| Equity-method investment activity, net of tax | 4                         | (3)                       | (12)                      |
-| Net income (loss)                             | $ 33,364                  | $ (2,722)                 | $ 30,425                  |
+
+|                                               | Year Ended December 31,               | Year Ended December 31, | Year Ended December 31, |
+| ----------------------------------------------- | --------------------------------------- | ------------------------- | ------------------------- |
+|                                               | 2021                                  | 2022                    | 2023                    |
+| North America                                 |                                       |                         |                         |
+| Net sales                                     | $ 279,833                 | $ 315,880 | $ 352,828               |                         |
+| Operating expenses                            | 272,562                               | 318,727                 | 337,951                 |
+| Operating income (loss)                       | $ 7,271                   | $ (2,847) | $ 14,877                |                         |
+| International                                 |                                       |                         |                         |
+| Net sales                                     | $ 127,787                 | $ 118,007 | $ 131,200               |                         |
+| Operating expenses                            | 128,711                               | 125,753                 | 133,856                 |
+| Operating loss                                | $ (924)                   | $ (7,746) | $ (2,656)               |                         |
+| AWS                                           |                                       |                         |                         |
+| Net sales                                     | $ 62,202                  | $ 80,096  | $ 90,757                |                         |
+| Operating expenses                            | 43,670                                | 57,255                  | 66,126                  |
+| Operating income                              | $ 18,532                  | $ 22,841  | $ 24,631                |                         |
+| Consolidated                                  |                                       |                         |                         |
+| Net sales                                     | $ 469,822                 | $ 513,983 | $ 574,785               |                         |
+| Operating expenses                            | 444,943                               | 501,735                 | 537,933                 |
+| Operating income                              | 24,879                                | 12,248                  | 36,852                  |
+| Total non-operating income (expense)          | 13,272                                | (18,184)                | 705                     |
+| Benefit (provision) for income taxes          | (4,791)                               | 3,217                   | (7,120)                 |
+| Equity-method investment activity, net of tax | 4                                     | (3)                     | (12)                    |
+| Net income (loss)                             | $ 33,364                  | $ (2,722) | $ 30,425                |                         |
 
 <!-- page break -->
 
 Net sales by groups of similar products and services, which also have similar economic characteristics, is as follows (in millions):
 
-|                                 | Year Ended December 31,   | Year Ended December 31,   | Year Ended December 31,   |
-|---------------------------------|---------------------------|---------------------------|---------------------------|
-|                                 | 2021                      | 2022                      | 2023                      |
-| Net Sales:                      |                           |                           |                           |
-| Online stores (1)               | $ 222,075                 | $ 220,004                 | $ 231,872                 |
-| Physical stores (2)             | 17,075                    | 18,963                    | 20,030                    |
-| Third-party seller services (3) | 103,366                   | 117,716                   | 140,053                   |
-| Advertising services (4)        | 31,160                    | 37,739                    | 46,906                    |
-| Subscription services (5)       | 31,768                    | 35,218                    | 40,209                    |
-| AWS                             | 62,202                    | 80,096                    | 90,757                    |
-| Other (6)                       | 2,176                     | 4,247                     | 4,958                     |
-| Consolidated                    | $ 469,822                 | $ 513,983                 | $ 574,785                 |
+
+|                                 | Year Ended December 31,               | Year Ended December 31, | Year Ended December 31, |
+| --------------------------------- | --------------------------------------- | ------------------------- | ------------------------- |
+|                                 | 2021                                  | 2022                    | 2023                    |
+| Net Sales:                      |                                       |                         |                         |
+| Online stores (1)               | $ 222,075                 | $ 220,004 | $ 231,872               |                         |
+| Physical stores (2)             | 17,075                                | 18,963                  | 20,030                  |
+| Third-party seller services (3) | 103,366                               | 117,716                 | 140,053                 |
+| Advertising services (4)        | 31,160                                | 37,739                  | 46,906                  |
+| Subscription services (5)       | 31,768                                | 35,218                  | 40,209                  |
+| AWS                             | 62,202                                | 80,096                  | 90,757                  |
+| Other (6)                       | 2,176                                 | 4,247                   | 4,958                   |
+| Consolidated                    | $ 469,822                 | $ 513,983 | $ 574,785               |                         |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -2184,28 +2228,30 @@ Net sales by groups of similar products and services, which also have similar ec
 
 Net sales are attributed to countries primarily based on country-focused online and physical stores or, for AWS purposes, the selling entity. Net sales attributed to countries that represent a significant portion of consolidated net sales are as follows (in millions):
 
-|                | Year Ended December 31,   | Year Ended December 31,   | Year Ended December 31,   |
-|----------------|---------------------------|---------------------------|---------------------------|
-|                | 2021                      | 2022                      | 2023                      |
-| United States  | $ 314,006                 | $ 356,113                 | $ 395,637                 |
-| Germany        | 37,326                    | 33,598                    | 37,588                    |
-| United Kingdom | 31,914                    | 30,074                    | 33,591                    |
-| Japan          | 23,071                    | 24,396                    | 26,002                    |
-| Rest of world  | 63,505                    | 69,802                    | 81,967                    |
-| Consolidated   | $ 469,822                 | $ 513,983                 | $ 574,785                 |
+
+|                | Year Ended December 31,               | Year Ended December 31, | Year Ended December 31, |
+| ---------------- | --------------------------------------- | ------------------------- | ------------------------- |
+|                | 2021                                  | 2022                    | 2023                    |
+| United States  | $ 314,006                 | $ 356,113 | $ 395,637               |                         |
+| Germany        | 37,326                                | 33,598                  | 37,588                  |
+| United Kingdom | 31,914                                | 30,074                  | 33,591                  |
+| Japan          | 23,071                                | 24,396                  | 26,002                  |
+| Rest of world  | 63,505                                | 69,802                  | 81,967                  |
+| Consolidated   | $ 469,822                 | $ 513,983 | $ 574,785               |                         |
 
 <!-- page break -->
 
 Total segment assets exclude corporate assets, such as cash and cash equivalents, marketable securities, other long-term investments, corporate facilities, goodwill and other acquired intangible assets, and tax assets. Technology infrastructure assets are allocated among the segments based on usage, with the majority allocated to the AWS segment. Total segment assets reconciled to consolidated amounts are as follows (in millions):
 
-|                   | December 31,   | December 31,   | December 31,   |
-|-------------------|----------------|----------------|----------------|
-|                   | 2021           | 2022           | 2023           |
-| North America (1) | $ 161,255      | $ 185,268      | $ 196,029      |
-| International (1) | 57,983         | 64,666         | 69,718         |
-| AWS (2)           | 63,835         | 88,491         | 108,533        |
-| Corporate         | 137,476        | 124,250        | 153,574        |
-| Consolidated      | $ 420,549      | $ 462,675      | $ 527,854      |
+
+|                   | December 31,               | December 31, | December 31, |
+| ------------------- | ---------------------------- | -------------- | -------------- |
+|                   | 2021                       | 2022         | 2023         |
+| North America (1) | $ 161,255      | $ 185,268 | $ 196,029    |              |
+| International (1) | 57,983                     | 64,666       | 69,718       |
+| AWS (2)           | 63,835                     | 88,491       | 108,533      |
+| Corporate         | 137,476                    | 124,250      | 153,574      |
+| Consolidated      | $ 420,549      | $ 462,675 | $ 527,854    |              |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -2215,25 +2261,27 @@ Total segment assets exclude corporate assets, such as cash and cash equivalents
 
 Property and equipment, net by segment is as follows (in millions):
 
-|               | December 31,   | December 31,   | December 31,   |
-|---------------|----------------|----------------|----------------|
-|               | 2021           | 2022           | 2023           |
-| North America | $ 83,640       | $ 90,076       | $ 93,632       |
-| International | 21,718         | 23,347         | 24,357         |
-| AWS           | 43,245         | 60,324         | 72,701         |
-| Corporate     | 11,678         | 12,968         | 13,487         |
-| Consolidated  | $ 160,281      | $ 186,715      | $ 204,177      |
+
+|               | December 31,               | December 31, | December 31, |
+| --------------- | ---------------------------- | -------------- | -------------- |
+|               | 2021                       | 2022         | 2023         |
+| North America | $ 83,640       | $ 90,076  | $ 93,632     |              |
+| International | 21,718                     | 23,347       | 24,357       |
+| AWS           | 43,245                     | 60,324       | 72,701       |
+| Corporate     | 11,678                     | 12,968       | 13,487       |
+| Consolidated  | $ 160,281      | $ 186,715 | $ 204,177    |              |
 
 Total net additions to property and equipment by segment are as follows (in millions):
 
-|                   | Year Ended December 31,   | Year Ended December 31,   | Year Ended December 31,   |
-|-------------------|---------------------------|---------------------------|---------------------------|
-|                   | 2021                      | 2022                      | 2023                      |
-| North America (1) | $ 37,397                  | $ 23,682                  | $ 17,529                  |
-| International (1) | 10,259                    | 6,711                     | 4,144                     |
-| AWS (2)           | 22,047                    | 27,755                    | 24,843                    |
-| Corporate         | 2,622                     | 2,688                     | 1,828                     |
-| Consolidated      | $ 72,325                  | $ 60,836                  | $ 48,344                  |
+
+|                   | Year Ended December 31,              | Year Ended December 31, | Year Ended December 31, |
+| ------------------- | -------------------------------------- | ------------------------- | ------------------------- |
+|                   | 2021                                 | 2022                    | 2023                    |
+| North America (1) | $ 37,397                  | $ 23,682 | $ 17,529                |                         |
+| International (1) | 10,259                               | 6,711                   | 4,144                   |
+| AWS (2)           | 22,047                               | 27,755                  | 24,843                  |
+| Corporate         | 2,622                                | 2,688                   | 1,828                   |
+| Consolidated      | $ 72,325                  | $ 60,836 | $ 48,344                |                         |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -2245,13 +2293,14 @@ U.S. property and equipment, net and operating leases were $155.0 billion, $180.
 
 Depreciation and amortization expense on property and equipment, including corporate property and equipment, are allocated to all segments based on usage. Total depreciation and amortization expense, by segment, is as follows (in millions):
 
-|               | Year Ended December 31,   | Year Ended December 31,   | Year Ended December 31,   |
-|---------------|---------------------------|---------------------------|---------------------------|
-|               | 2021                      | 2022                      | 2023                      |
-| North America | $ 9,234                   | $ 11,565                  | $ 13,678                  |
-| International | 3,022                     | 3,483                     | 4,016                     |
-| AWS           | 10,653                    | 9,876                     | 12,531                    |
-| Consolidated  | $ 22,909                  | $ 24,924                  | $ 30,225                  |
+
+|               | Year Ended December 31,              | Year Ended December 31, | Year Ended December 31, |
+| --------------- | -------------------------------------- | ------------------------- | ------------------------- |
+|               | 2021                                 | 2022                    | 2023                    |
+| North America | $ 9,234                   | $ 11,565 | $ 13,678                |                         |
+| International | 3,022                                | 3,483                   | 4,016                   |
+| AWS           | 10,653                               | 9,876                   | 12,531                  |
+| Consolidated  | $ 22,909                  | $ 24,924 | $ 30,225                |                         |
 
 <!-- page break -->
 
@@ -2303,10 +2352,11 @@ A company's internal control over financial reporting is a process designed to p
 
 Because of its inherent limitations, internal control over financial reporting may not prevent or detect misstatements. Also, projections of any evaluation of effectiveness to future periods are subject to the risk that controls may become inadequate because of changes in conditions, or that the degree of compliance with the policies or procedures may deteriorate.
 
-|                     | /s/ Ernst & Young LLP   |
-|---------------------|-------------------------|
-| Seattle, Washington |                         |
-| February 1, 2024    |                         |
+
+|                     | /s/ Ernst & Young LLP |
+| --------------------- | ----------------------- |
+| Seattle, Washington |                       |
+| February 1, 2024    |                       |
 
 <!-- page break -->
 
@@ -2362,8 +2412,9 @@ Information required by Item 14 of Part III is included in our Proxy Statement r
 
 ## (a) List of Documents Filed as a Part of This Report:
 
+
 | (1) Index to Consolidated Financial Statements:                                                            |
-|------------------------------------------------------------------------------------------------------------|
+| ------------------------------------------------------------------------------------------------------------ |
 | Report of Ernst & Young LLP, Independent Registered Public Accounting Firm                                 |
 | Consolidated Statements of Cash Flows for each of the three years ended December 31, 2023                  |
 | Consolidated Statements of Operations for each of the three years ended December 31, 2023                  |
@@ -2383,25 +2434,27 @@ See exhibits listed under Part (b) below.
 
 (b) Exhibits:
 
-|   Exhibit Number | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
-|------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|              3.1 | Amended and Restated Certificate of Incorporation of Amazon.com, Inc. (incorporated by reference to the Company's Current Report on Form 8-K, filed May 27, 2022).                                                                                                                                                                                                                                                                                                                                                                                |
-|              3.2 | Amended and Restated Bylaws of Amazon.com, Inc. (incorporated by reference to the Company's Current Report on Form 8-K, filed January 6, 2023).                                                                                                                                                                                                                                                                                                                                                                                                   |
-|              4.1 | Indenture, dated as of November 29, 2012, between Amazon.com, Inc. and Wells Fargo Bank, National Association, as trustee (incorporated by reference to the Company's Current Report on Form 8-K, filed November 29, 2012).                                                                                                                                                                                                                                                                                                                       |
-|              4.2 | Supplemental Indenture, dated as of April 13, 2022, among Amazon.com, Inc., Wells Fargo Bank, National Association, as prior trustee, and Computershare Trust Company, National Association, as successor trustee, containing Form of 2.730% Note due 2024, Form of 3.000% Note due 2025, Form of 3.300% Note due 2027, Form of 3.450% Note due 2029, Form of 3.600% Note due 2032, Form of 3.950% Note due 2052, and Form of 4.100% Note due 2062 (incorporated by reference to the Company's Current Report on Form 8-K, filed April 13, 2022). |
-|              4.3 | Officers' Certificate of Amazon.com, Inc., dated as of December 5, 2014, containing Form of 2.600% Note due 2019, Form of 3.300% Note due 2021, Form of 3.800% Note due 2024, Form of 4.800% Note due 2034, and Form of 4.950% Note due 2044 (incorporated by reference to the Company's Current Report on Form 8-K, filed December 5, 2014).                                                                                                                                                                                                     |
-|              4.4 | Officers' Certificate of Amazon.com, Inc., dated as of August 22, 2017, containing Form of 1.900% Note due 2020, Form of 2.400% Note due 2023, Form of 2.800% Note due 2024, Form of 3.150% Note due 2027, Form of 3.875% Note due 2037, Form of 4.050% Note due 2047, and Form of 4.250% Note due 2057 (incorporated by reference to the Company's Current Report on Form 8-K, filed August 22, 2017).                                                                                                                                           |
-|              4.5 | Officers' Certificate of Amazon.com, Inc., dated as of December 20, 2017, containing Form of 5.200% Note due 2025 (incorporated by reference to the Company's Current Report on Form 8-K, filed December 20, 2017).                                                                                                                                                                                                                                                                                                                               |
+
+| Exhibit Number | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
+| ---------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 3.1            | Amended and Restated Certificate of Incorporation of Amazon.com, Inc. (incorporated by reference to the Company's Current Report on Form 8-K, filed May 27, 2022).                                                                                                                                                                                                                                                                                                                                                                                |
+| 3.2            | Amended and Restated Bylaws of Amazon.com, Inc. (incorporated by reference to the Company's Current Report on Form 8-K, filed January 6, 2023).                                                                                                                                                                                                                                                                                                                                                                                                   |
+| 4.1            | Indenture, dated as of November 29, 2012, between Amazon.com, Inc. and Wells Fargo Bank, National Association, as trustee (incorporated by reference to the Company's Current Report on Form 8-K, filed November 29, 2012).                                                                                                                                                                                                                                                                                                                       |
+| 4.2            | Supplemental Indenture, dated as of April 13, 2022, among Amazon.com, Inc., Wells Fargo Bank, National Association, as prior trustee, and Computershare Trust Company, National Association, as successor trustee, containing Form of 2.730% Note due 2024, Form of 3.000% Note due 2025, Form of 3.300% Note due 2027, Form of 3.450% Note due 2029, Form of 3.600% Note due 2032, Form of 3.950% Note due 2052, and Form of 4.100% Note due 2062 (incorporated by reference to the Company's Current Report on Form 8-K, filed April 13, 2022). |
+| 4.3            | Officers' Certificate of Amazon.com, Inc., dated as of December 5, 2014, containing Form of 2.600% Note due 2019, Form of 3.300% Note due 2021, Form of 3.800% Note due 2024, Form of 4.800% Note due 2034, and Form of 4.950% Note due 2044 (incorporated by reference to the Company's Current Report on Form 8-K, filed December 5, 2014).                                                                                                                                                                                                     |
+| 4.4            | Officers' Certificate of Amazon.com, Inc., dated as of August 22, 2017, containing Form of 1.900% Note due 2020, Form of 2.400% Note due 2023, Form of 2.800% Note due 2024, Form of 3.150% Note due 2027, Form of 3.875% Note due 2037, Form of 4.050% Note due 2047, and Form of 4.250% Note due 2057 (incorporated by reference to the Company's Current Report on Form 8-K, filed August 22, 2017).                                                                                                                                           |
+| 4.5            | Officers' Certificate of Amazon.com, Inc., dated as of December 20, 2017, containing Form of 5.200% Note due 2025 (incorporated by reference to the Company's Current Report on Form 8-K, filed December 20, 2017).                                                                                                                                                                                                                                                                                                                               |
 
 ## PART IV
 
 <!-- page break -->
 
-| 4.6   | Officers' Certificate of Amazon.com, Inc., dated as of June 3, 2020, containing Form of 0.400% Note due 2023, Form of 0.800% Note due 2025, Form of 1.200% Note due 2027, Form of 1.500% Note due 2030, Form of 2.500% Note due 2050, and Form of 2.700% Note due 2060 (incorporated by reference to the Company's Current Report on Form 8-K, filed June 3, 2020).                                                             |
-|-------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 4.7   | Officers' Certificate of Amazon.com, Inc., dated as of May 12, 2021, containing Form of 0.250% Note due 2023, Form of 0.450% Note due 2024, Form of 1.000% Note due 2026, Form of 1.650% Note due 2028, Form of 2.100% Note due 2031, Form of 2.875% Note due 2041, Form of 3.100% Note due 2051, and Form of 3.250% Note due 2061 (incorporated by reference to the Company's Current Report on Form 8-K, filed May 12, 2021). |
-| 4.8   | Officers' Certificate of Amazon.com, Inc., dated as of December 1, 2022, containing Form of 4.700% Note due 2024, Form of 4.600% Note due 2025, Form of 4.550% Note due 2027, Form of 4.650% Note due 2029, and Form of 4.700% Note due 2032 (incorporated by reference to the Company's Current Report on Form 8-K, filed December 1, 2022).                                                                                   |
-| 4.9   | Description of Securities (incorporated by reference to the Company's Annual Report on Form 10-K for the Year ended December 31, 2019).                                                                                                                                                                                                                                                                                         |
+
+| 4.6    | Officers' Certificate of Amazon.com, Inc., dated as of June 3, 2020, containing Form of 0.400% Note due 2023, Form of 0.800% Note due 2025, Form of 1.200% Note due 2027, Form of 1.500% Note due 2030, Form of 2.500% Note due 2050, and Form of 2.700% Note due 2060 (incorporated by reference to the Company's Current Report on Form 8-K, filed June 3, 2020).                                                             |
+| -------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 4.7    | Officers' Certificate of Amazon.com, Inc., dated as of May 12, 2021, containing Form of 0.250% Note due 2023, Form of 0.450% Note due 2024, Form of 1.000% Note due 2026, Form of 1.650% Note due 2028, Form of 2.100% Note due 2031, Form of 2.875% Note due 2041, Form of 3.100% Note due 2051, and Form of 3.250% Note due 2061 (incorporated by reference to the Company's Current Report on Form 8-K, filed May 12, 2021). |
+| 4.8    | Officers' Certificate of Amazon.com, Inc., dated as of December 1, 2022, containing Form of 4.700% Note due 2024, Form of 4.600% Note due 2025, Form of 4.550% Note due 2027, Form of 4.650% Note due 2029, and Form of 4.700% Note due 2032 (incorporated by reference to the Company's Current Report on Form 8-K, filed December 1, 2022).                                                                                   |
+| 4.9    | Description of Securities (incorporated by reference to the Company's Annual Report on Form 10-K for the Year ended December 31, 2019).                                                                                                                                                                                                                                                                                         |
 | 10.1† | 1997 Stock Incentive Plan (amended and restated) (incorporated by reference to the Company's Quarterly Report on Form 10-Q for the Quarter ended June 30, 2022).                                                                                                                                                                                                                                                                |
 | 10.2† | 1999 Nonofficer Employee Stock Option Plan (amended and restated) (incorporated by reference to the Company's Quarterly Report on Form 10-Q for the Quarter ended June 30, 2022).                                                                                                                                                                                                                                               |
 | 10.3† | Form of Indemnification Agreement between Amazon.com, Inc. and each of its Directors (incorporated by reference to Exhibit 10.1 to the Company's Registration Statement on Form S-1 (Registration No. 333-23795) filed March 24, 1997, as amended on April 21, 1997).                                                                                                                                                           |
@@ -2409,14 +2462,14 @@ See exhibits listed under Part (b) below.
 | 10.5† | Form of Restricted Stock Unit Agreement for Directors (incorporated by reference to the Company's Annual Report on Form 10-K for the Year ended December 31, 2002).                                                                                                                                                                                                                                                             |
 | 10.6† | Form of Restricted Stock Agreement (incorporated by reference to the Company's Annual Report on Form 10-K for the Year ended December 31, 2001).                                                                                                                                                                                                                                                                                |
 | 10.7† | Form of Global Restricted Stock Unit Award Agreement for Executive Officers.                                                                                                                                                                                                                                                                                                                                                    |
-| 10.8  | Term Loan Agreement, dated as of January 3, 2023, among Amazon.com, Inc., Toronto Dominion (Texas) LLC, as administrative agent, and the other lenders party thereto (incorporated by reference to the Company's Current Report on Form 8-K, filed January 3, 2023).                                                                                                                                                            |
-| 10.9  | Five-Year Revolving Credit Agreement, dated as of November 1, 2023, among Amazon.com, Inc., Citibank N.A., as administrative agent, and the lenders party thereto (incorporated by reference to the Company's Current Report on Form 8-K, filed November 1, 2023).                                                                                                                                                              |
-| 10.10 | 364-Day Revolving Credit Agreement, dated as of November 1, 2023, among Amazon.com, Inc., Citibank N.A., as administrative agent, and the lenders party thereto (incorporated by reference to the Company's Current Report on Form 8-K, filed November 1, 2023).                                                                                                                                                                |
-| 21.1  | List of Significant Subsidiaries.                                                                                                                                                                                                                                                                                                                                                                                               |
-| 23.1  | Consent of Independent Registered Public Accounting Firm.                                                                                                                                                                                                                                                                                                                                                                       |
-| 31.1  | Certification of Andrew R. Jassy, President and Chief Executive Officer of Amazon.com, Inc., pursuant to Rule 13a-14(a) under the Securities Exchange Act of 1934.                                                                                                                                                                                                                                                              |
-| 31.2  | Certification of Brian T. Olsavsky, Senior Vice President and Chief Financial Officer of Amazon.com, Inc., pursuant to Rule 13a-14(a) under the Securities Exchange Act of 1934.                                                                                                                                                                                                                                                |
-| 32.1  | Certification of Andrew R. Jassy, President and Chief Executive Officer of Amazon.com, Inc., pursuant to 18 U.S.C. Section 1350.                                                                                                                                                                                                                                                                                                |
+| 10.8   | Term Loan Agreement, dated as of January 3, 2023, among Amazon.com, Inc., Toronto Dominion (Texas) LLC, as administrative agent, and the other lenders party thereto (incorporated by reference to the Company's Current Report on Form 8-K, filed January 3, 2023).                                                                                                                                                            |
+| 10.9   | Five-Year Revolving Credit Agreement, dated as of November 1, 2023, among Amazon.com, Inc., Citibank N.A., as administrative agent, and the lenders party thereto (incorporated by reference to the Company's Current Report on Form 8-K, filed November 1, 2023).                                                                                                                                                              |
+| 10.10  | 364-Day Revolving Credit Agreement, dated as of November 1, 2023, among Amazon.com, Inc., Citibank N.A., as administrative agent, and the lenders party thereto (incorporated by reference to the Company's Current Report on Form 8-K, filed November 1, 2023).                                                                                                                                                                |
+| 21.1   | List of Significant Subsidiaries.                                                                                                                                                                                                                                                                                                                                                                                               |
+| 23.1   | Consent of Independent Registered Public Accounting Firm.                                                                                                                                                                                                                                                                                                                                                                       |
+| 31.1   | Certification of Andrew R. Jassy, President and Chief Executive Officer of Amazon.com, Inc., pursuant to Rule 13a-14(a) under the Securities Exchange Act of 1934.                                                                                                                                                                                                                                                              |
+| 31.2   | Certification of Brian T. Olsavsky, Senior Vice President and Chief Financial Officer of Amazon.com, Inc., pursuant to Rule 13a-14(a) under the Securities Exchange Act of 1934.                                                                                                                                                                                                                                                |
+| 32.1   | Certification of Andrew R. Jassy, President and Chief Executive Officer of Amazon.com, Inc., pursuant to 18 U.S.C. Section 1350.                                                                                                                                                                                                                                                                                                |
 
 <!-- page break -->
 
@@ -2579,7 +2632,6 @@ For purposes of the Award, your employment will be considered terminated as of t
 Unless the Plan Administrator determines otherwise, a transfer of employment or services between or among the Company and its Subsidiaries shall not be considered a termination of employment. Further, unless the Plan Administrator determines otherwise, including through policies it may adopt from time to time regarding part-time work arrangements or reduced work schedules, and except as otherwise required by local law, for purposes of this Award only, any reduction in your regular hours of employment to less than thirty hours per week is deemed a termination of your employment with the Company or any Subsidiary. In case of termination of your employment for Cause or for a violation of the Company's code of business conduct and ethics, the Award shall automatically  terminate  upon  first  notification  to  you  of  such  termination,  unless  the  Plan  Administrator  determines  otherwise.  If  your  employment  is suspended pending an investigation of whether you should be terminated for Cause or for a violation of the Company's code of business conduct and ethics, all of your rights under the Award likewise may be suspended during the period of investigation. The Plan Administrator, the Vice President of Human Resources, the Associate General Counsel, Labor and Employment, or any other officer of the Company delegated such authority by the Plan Administrator shall have the exclusive discretion to determine when you are no longer actively providing services to the Company or any Subsidiary or when your rights under the Award may be suspended pending an investigation of whether you should be terminated for Cause or a violation of the Company's code of business conduct and ethics.
 
 7. Leave of Absence and Change in Work Schedule. Your rights under the Award in the event of a leave of absence or a change in your regularly  scheduled  hours  of  employment  (other  than  a  change  addressed  in  Section  6  of  this Agreement)  will  be  affected  in  accordance  with  applicable Company policies, including its leave of absence policy and policies regarding part-time work arrangements or reduced work schedules, and this Agreement. A copy of the Company's leave of absence policy or other applicable policies may be obtained by contacting the Company's stock plan administration team.
-
 8. Right to Shares. You shall not have any right in, to or with respect to any of the Shares (including any voting rights or rights with respect to dividends paid on the Common Stock) issuable under the Award until the Award is settled by the issuance of such Shares to you.
 
 ## 9. Taxes.
@@ -2597,7 +2649,6 @@ Unless the Plan Administrator determines otherwise, a transfer of employment or 
 (c) Right to Retain Shares or Cash. The Company may refuse to issue or deliver any Shares or the proceeds from the sale of Shares to you until the obligation for any Tax-Related Items due in connection with the Award has been satisfied. To the extent permitted by law, the Company has the right to retain, without notice, from Shares issuable under the Award, Shares having a value sufficient to satisfy the Tax-Related Items. Further, the Company or the Employer has the right to retain, without notice, from salary or other amounts payable to you, cash sufficient to satisfy the Tax-Related Items. If your obligation for Tax-Related Items is satisfied by the Company withholding in Shares, for tax purposes, you are deemed to have been issued the full number of Shares subject to the vested Award, notwithstanding that a number of the Shares is held back solely for the purpose of paying the Tax-Related Items. You agree to pay to the Company or the Employer any amount of Tax-Related Items that the Company or the Employer may be required to withhold or account for as a result of your participation in the Plan that cannot be satisfied by the means described in this Section 9.
 
 10. Registration. The Company currently has an effective registration statement on file with the U.S. Securities and Exchange Commission with respect to the Shares subject to the Award. The Company intends to maintain this registration but has no obligation to do so. If the registration ceases to be effective, you will not be able to transfer or sell Shares issued to you pursuant to the Award unless exemptions from registration under applicable securities laws  are  available.  Such  exemptions  from  registration  are  very  limited  and  might  be  unavailable. You  agree  that  any  resale  by  you  of  the  Shares  issued pursuant to the Award shall comply in all respects with the requirements of all applicable securities laws, rules and regulations, including, without limitation, the provisions of the Securities Act, the Exchange Act and the respective rules and regulations promulgated thereunder, and any other law, rule or regulation including, without limitation, applicable securities law and exchange control regulations for your country of residence, as all may be amended from time to time. The Company shall not be obligated to either issue the Shares (or any benefit in lieu of the Shares) or permit the resale of any Shares if such issuance or resale would violate any such requirements.
-
 11. Limitation on Rights; Nature of Grant. By entering into this Agreement and accepting the Award, you acknowledge, understand and agree that:
 
 (a) the Plan is established voluntarily by the Company, it is discretionary in nature and it may be modified, suspended or terminated by the Company at any time, to the extent permitted by the Plan;
@@ -2619,8 +2670,10 @@ Unless the Plan Administrator determines otherwise, a transfer of employment or 
 - (k) the following provisions apply to you only if you are providing services outside the United States:
 - (i)        notwithstanding subsection 11(f) hereof, the Award and the Shares subject to the Award are not part of normal or expected compensation or salary for any purpose; and
 - (ii)        you  acknowledge  and  agree  that  neither  the  Company  or  any  Subsidiary  nor  the  Employer  shall  be  liable  for  any  foreign exchange rate fluctuation between your local currency and the U.S. dollar that may affect the value of the Award or of any amounts due to you pursuant to the settlement of the Award or the subsequent sale of any Shares issued upon settlement.
+
 12. No  Advice  Regarding  Grant. The  Company  is  not  providing  any  tax,  legal  or  financial  advice,  nor  is  the  Company  making  any recommendations regarding your participation in the Plan, or your acquisition or sale of the underlying Shares. You are hereby advised to consult with your own personal tax, legal and financial advisors regarding your participation in the Plan before taking any action related to the Plan.
 13. Employee Data Privacy. By entering into this Agreement and accepting the Award:
+
 - (a) you explicitly and unambiguously consent to the collection, use and transfer, in electronic or other form, of any of your personal data as described in this Agreement and any other restricted stock unit grant materials ('Data') by and among, as applicable, the Employer, the Company and its Subsidiaries for the exclusive purpose of implementing, administering and managing your participation in the Plan;
 - (b) you  understand  that  the  Company  and  the  Employer  may,  for  the  exclusive  purpose  of  implementing,  administering  and managing the Plan, hold certain personal information about you, including but not limited to your name, home address and telephone number, date of birth, social insurance number or other identification number, salary, nationality, job title, and details of all awards or entitlements to Common Stock granted to you under the Plan or otherwise ('Data');
 - (c) you  understand  that  Data  will  be  transferred  to,  in  electronic  or  other  form,  and  stored  by,  a  broker  or  stock  plan  service provider selected by the Company, to assist the Company with the implementation, administration and management of the Plan. You understand that the recipients  of  the  Data  may  be  located  in  the  United  States  or  elsewhere,  and  that  the  recipients'  country  may  have  different  data  privacy  laws  and protections than your country. You authorize the Company, the broker or stock plan services provider, and any other possible recipients that may
@@ -2641,19 +2694,14 @@ the Plan.
 15. Governing Law and Venue. The Award and this Agreement shall be governed by and construed in accordance with the laws of the State of Washington, U.S.A., without regard to conflict of laws principles. Each party agrees to exclusive personal jurisdiction and venue in the federal and state courts in King County, Washington, U.S.A., for any dispute arising out of this Agreement.
 16. Language. If you have received this Agreement or any other document related to the Plan or the Award translated into a language other than English and if the meaning of the translated version is different than the English version, the English version will control.
 17. Electronic Delivery and Acceptance. The Company may, in its sole discretion, decide to deliver any documents related to the Award and participation in the Plan or future Awards that may be granted under the Plan by electronic means or to request your consent to participate in the Plan by electronic means. You hereby consent to receive such documents by electronic delivery and, if requested, to agree to participate in the Plan through an on-line or electronic system established and maintained by the Company or a third party designated by the Company.
-
 18. Appendix. Notwithstanding  the  provisions  of  this Agreement,  the Award  shall  be  subject  to  any  special  terms  and  conditions  for  your country set forth in the Appendix to this Agreement. To the extent any provision in the Appendix is inconsistent with a provision in the body of this Agreement, the provision in the Appendix shall prevail. Moreover, if you relocate to one of the countries included in the Appendix, the terms and conditions for such country  will  apply  to  you  to  the  extent  the  Company  determines  that  the  application  of  such  terms  and  conditions  is  necessary  or  advisable  for  legal  or administrative reasons.
-
 19. Compliance with Applicable Laws. You acknowledge that, as a result of your participation in the Plan, you may have obligations under applicable securities, exchange control or other laws or regulations in effect in your country. Without limitation, such obligations may include obligations to report your acquisition of Awards or Shares to local regulators, to repatriate proceeds from the sale of Shares and dividends (if any) to your home country, to engage a locally licensed intermediary to assist with transactions in the Shares, or to obtain licenses or approvals from local regulators prior to acquiring or selling Shares. Further, depending on your country of residence, you may be subject to insider trading restrictions or market abuse laws, which may affect your ability  to  acquire  or  sell  Shares  or  rights  to  Shares  ( e.g .,  restricted  stock  units)  under  the  Plan  during  such  times  as  you  are  considered  to  have  'inside information' regarding the Company (as defined by the laws in your country). Any restrictions under these insider trading or market abuse laws or regulations are separate from and in addition to any restrictions that may be imposed under any applicable Company insider trading policy. Neither the Company, the Employer, nor any Subsidiary will be liable for any fines or penalties that you may incur as a result of your failure to comply with any applicable laws. You should be aware that securities, exchange control, insider trading and other laws may change frequently and often without notice. You are hereby advised to confirm the legal obligations that may arise from your participation in the Plan with a qualified advisor.
 
 <!-- page break -->
 
 20. Imposition of Other Requirements. The Company reserves the right to impose other requirements on your participation in the Plan, on the Award and on any Shares issued in settlement of the Award, to the extent the Company determines it is necessary or advisable for legal or administrative reasons, and to require you to sign any additional agreements or undertakings that may be necessary to accomplish the foregoing.
-
 21. Waiver. You acknowledge that a waiver by the Company of breach of any provision of this Agreement shall not operate or be construed as a waiver of any other provision of this Agreement, or of any subsequent breach by you or any other Participant.
-
 22. Recoupment. By entering into this Agreement and accepting the Award, you agree that if, at the time of grant of this Award or at any time thereafter, you (a) are an officer required to file reports under Section 16 of the Securities Exchange Act of 1934, as amended, or (b) become employed at level 11 or above, this Award and any other equity awards granted to you, the shares issuable or issued under any such awards, the proceeds from sales of any such shares, and any cash bonuses paid to you by the Company are subject to recoupment pursuant to the Company's clawback policy, as amended from time to time.
-
 23. Execution of Agreement. By electronically or otherwise accepting this Agreement, you acknowledge your understanding and acceptance of the terms and conditions of the Award. The Company has no obligation to issue you Shares under this Agreement if you do not accept the Award. Further, any acceptance of Shares issued pursuant to this Agreement shall constitute your acceptance of the Award and your agreement with all terms and conditions of the Award, as set forth in the Plan and this Agreement.
 
 <!-- page break -->
@@ -2690,7 +2738,7 @@ Title: \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\
 
 <!-- page break -->
 
-****
+---
 
 ## UNITED STATES
 
@@ -2706,17 +2754,18 @@ Code Section 409A. For U.S. taxpayers, it is the intent that the grant of the Aw
 
 ## AMAZON.COM, INC. LIST OF SIGNIFICANT SUBSIDIARIES
 
-| Legal Name                            | Jurisdiction   | Percent Owned   |
-|---------------------------------------|----------------|-----------------|
-| Amazon.com Services LLC               | Delaware       | 100 %           |
-| Amazon.com Sales, Inc.                | Delaware       | 100 %           |
-| Amazon Data Services, Inc.            | Delaware       | 100 %           |
-| Amazon Web Services, Inc.             | Delaware       | 100 %           |
-| Amazon Technologies, Inc.             | Nevada         | 100 %           |
-| Amazon.com NV Investment Holdings LLC | Nevada         | 100 %           |
-| Amazon US Services LLC                | Delaware       | 100 %           |
-| A100 ROW, Inc.                        | Delaware       | 100 %           |
-| Day One Insurance, Inc.               | Arizona        | 100 %           |
+
+| Legal Name                            | Jurisdiction | Percent Owned |
+| --------------------------------------- | -------------- | --------------- |
+| Amazon.com Services LLC               | Delaware     | 100 %         |
+| Amazon.com Sales, Inc.                | Delaware     | 100 %         |
+| Amazon Data Services, Inc.            | Delaware     | 100 %         |
+| Amazon Web Services, Inc.             | Delaware     | 100 %         |
+| Amazon Technologies, Inc.             | Nevada       | 100 %         |
+| Amazon.com NV Investment Holdings LLC | Nevada       | 100 %         |
+| Amazon US Services LLC                | Delaware     | 100 %         |
+| A100 ROW, Inc.                        | Delaware     | 100 %         |
+| Day One Insurance, Inc.               | Arizona      | 100 %         |
 
 <!-- page break -->
 
@@ -2747,11 +2796,8 @@ of our reports dated February 1, 2024, with respect to the consolidated financia
 I, Andrew R. Jassy, certify that:
 
 1. I have reviewed this Form 10-K of Amazon.com, Inc.;
-
 2. Based on my knowledge, this report does not contain any untrue statement of a material fact or omit to state a material fact necessary to make the statements made, in light of the circumstances under which such statements were made, not misleading with respect to the period covered by this report;
-
 3. Based on my knowledge, the financial statements, and other financial information included in this report, fairly present in all material respects the financial condition, results of operations and cash flows of the registrant as of, and for, the periods presented in this report;
-
 4. The registrant's other certifying officer(s) and I are responsible for establishing and maintaining disclosure controls and procedures (as defined in Exchange Act Rules 13a-15(e) and 15d-15(e)) and internal control over financial reporting (as defined in Exchange Act Rules 13a-15(f) and 15d-15(f)) for the registrant and have:
 
 (a) Designed such disclosure controls and procedures, or caused such disclosure controls and procedures to be designed under our supervision, to ensure that material information relating to the registrant, including its consolidated subsidiaries, is made known to us by others within those entities, particularly during the period in which this report is being prepared;
@@ -2768,8 +2814,9 @@ I, Andrew R. Jassy, certify that:
 
 (b) Any fraud, whether or not material, that involves management or other employees who have a significant role in the registrant's internal control over financial reporting.
 
+
 | /s/ Andrew R. Jassy                   |
-|---------------------------------------|
+| --------------------------------------- |
 | Andrew R. Jassy                       |
 | President and Chief Executive Officer |
 | (Principal Executive Officer)         |
@@ -2783,11 +2830,8 @@ Date: February 1, 2024
 I, Brian T. Olsavsky, certify that:
 
 1. I have reviewed this Form 10-K of Amazon.com, Inc.;
-
 2. Based on my knowledge, this report does not contain any untrue statement of a material fact or omit to state a material fact necessary to make the statements made, in light of the circumstances under which such statements were made, not misleading with respect to the period covered by this report;
-
 3. Based on my knowledge, the financial statements, and other financial information included in this report, fairly present in all material respects the financial condition, results of operations and cash flows of the registrant as of, and for, the periods presented in this report;
-
 4. The registrant's other certifying officer(s) and I are responsible for establishing and maintaining disclosure controls and procedures (as defined in Exchange Act Rules 13a-15(e) and 15d-15(e)) and internal control over financial reporting (as defined in Exchange Act Rules 13a-15(f) and 15d-15(f)) for the registrant and have:
 
 (a) Designed such disclosure controls and procedures, or caused such disclosure controls and procedures to be designed under our supervision, to ensure that material information relating to the registrant, including its consolidated subsidiaries, is made known to us by others within those entities, particularly during the period in which this report is being prepared;
@@ -2804,8 +2848,9 @@ I, Brian T. Olsavsky, certify that:
 
 (b) Any fraud, whether or not material, that involves management or other employees who have a significant role in the registrant's internal control over financial reporting.
 
+
 | /s/ Brian T. Olsavsky                             |
-|---------------------------------------------------|
+| --------------------------------------------------- |
 | Brian T. Olsavsky                                 |
 | Senior Vice President and Chief Financial Officer |
 | (Principal Financial Officer)                     |
