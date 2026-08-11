@@ -1,0 +1,18 @@
+### Sources for Theme 2: Amazon H1 2024 Performance
+
+**Source 1: Amazon 10-Q (Q1 2024)**
+- **URL:** SEC EDGAR / Hybrid Search Result 'amazon 10-q q1 2024.md'
+- **Date:** April 2024
+- **Key Metadata:** Revenue $143.3B, Net Income $10.4B, Operating Income $15.3B.
+- **Key Quote:** "Effective January 1, 2024 we changed our estimate of the useful lives for our servers from five to six years... reduction in depreciation and amortization expense of $897 million."
+
+**Source 2: Amazon 10-Q (Q2 2024)**
+- **URL:** SEC EDGAR / Hybrid Search Result 'amazon 10-q q2 2024.md'
+- **Date:** August 2024
+- **Key Metadata:** Revenue $148.0B, Net Income $13.5B, Operating Income $14.7B.
+- **Segment Data:** AWS revenue $26.3B (19% growth).
+
+**Source 3: Yahoo Finance / Live Finance Researcher**
+- **Query:** Amazon 2024 earnings reports Q1 Q2 summary and trends
+- **Summary:** Verified re-acceleration of AWS from 13% in Q4 23 to 18.7% in Q2 24. CapEx surge to $83B projected for 2024. Advertising growth remained strong at 20-24% YoY.
+- **Note:** Highlights consumer spending caution on lower-ASP items despite overall profit growth.

@@ -1,0 +1,28 @@
+### Sources for Theme 4: Strategic Drivers (AI & Efficiency)
+
+**Source 1: Amazon 10-K (Annual Report) - Fiscal Year 2024**
+- **Date:** February 2025 (Reflecting full year 2024 results)
+- **Key Findings:** 
+  - CapEx reached $82.99 billion (up from $52.7 billion in 2023).
+  - Operating Income surged to $68.59 billion.
+  - Net Income reached $59.25 billion.
+  - Notes on fulfillment efficiency: "increased sales and investments... partially offset by fulfillment network efficiencies."
+  - Changes in server useful life estimates reduced depreciation expense, aiding operating margins.
+
+**Source 2: Amazon 10-Q (Quarterly Report) - Q2 & Q3 2024**
+- **Findings:**
+  - Detailed shipping cost breakdowns: $23.5B in Q3 2024.
+  - Technology and Infrastructure costs grew to $22.2B in Q3 2024 (5% growth), reflecting the infrastructure ramp.
+  - Fulfillment costs remained stable as a percentage of net sales at ~15.5%.
+
+**Source 3: Yahoo Finance / Market Data Analysis (Live Research Tool)**
+- **Findings:**
+  - Detailed breakdown of the Three-Layer AI Stack (Bottom: Compute, Middle: Bedrock, Top: Q/Rufus).
+  - Anthropic investment ($4B) context.
+  - 2025 CapEx projections ($131.8B) and their expected impact on FCF.
+  - Advertising segment growth rates (~20-24% YoY).
+
+**Key Quotes:**
+- "We seek to invest efficiently in numerous areas of technology and infrastructure... while operating at an ever increasing scale." (10-Q Q2 2024)
+- "The increase in cost of sales... is primarily due to increased product and shipping costs... partially offset by fulfillment network efficiencies." (10-Q Q3 2024)
+- "Amazon's core operating cash grew so fast ($115.9B) that it insulated FCF [from the $30B CapEx increase]." (Market Analysis Summary)

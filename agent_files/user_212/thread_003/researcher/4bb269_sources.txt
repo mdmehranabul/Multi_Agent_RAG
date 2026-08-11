@@ -1,0 +1,21 @@
+### Sources for Theme 5: Market Sentiment and Outlook (4bb269)
+
+1. **Yahoo Finance / Live Finance Research**
+   - Query: "Amazon (AMZN) stock outlook and analyst price targets late 2024"
+   - Key Stats: Current Price ~$272, Market Cap ~$2.94T, Forward P/E 26.4x.
+   - Consensus: 59 analysts, "Strong Buy" (1.3 rating).
+   - Price Targets: Median $325, High $400.
+
+2. **Amazon 10-Q (Quarter Ended September 30, 2024)**
+   - Source: SEC Filing / Hybrid Search
+   - Q4 Guidance: Net sales $181.5B - $188.5B; Operating Income $16.0B - $20.0B.
+   - Risks: Foreign exchange, global economic conditions, recessionary fears.
+
+3. **Amazon 10-K (Year Ended December 31, 2024)**
+   - Source: SEC Filing / Hybrid Search
+   - CapEx: $77.7B in 2024 vs $48.1B in 2023. Forecasted to increase in 2025.
+   - Anthropic Investment: Series of convertible note investments totaling over $8B in commitments/outlays through 2025.
+   - Executive Trading Plans: Rule 10b5-1 plans adopted by Andy Jassy, Brian Olsavsky, and others in Nov 2024.
+
+4. **Institutional Targets Table (Nov/Dec 2024 revisions)**
+   - Benchmark ($400), Barclays ($365), JP Morgan ($365), BMO ($360), Citi ($350).

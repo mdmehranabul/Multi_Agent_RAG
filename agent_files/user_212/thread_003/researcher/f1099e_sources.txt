@@ -1,0 +1,34 @@
+### Sources for Theme 3: Segment-wise Financial Performance
+
+**Source 1: Amazon 10-K for Fiscal Year 2023**
+- URL: (SEC Edgar / Internal Repository)
+- File Name: `amazon 10-k 2023.md`
+- Key Snippet: Segment Information Note 10.
+- Data:
+  * 2023 North America Net Sales: $352,828M; Op Income: $14,877M
+  * 2023 International Net Sales: $131,200M; Op Loss: ($2,656M)
+  * 2023 AWS Net Sales: $90,757M; Op Income: $24,631M
+- Metadata: Fiscal year ended Dec 31, 2023.
+
+**Source 2: Amazon Q1 2024 Earnings Results**
+- URL: (Live Finance Research Search / Yahoo Finance)
+- Key Snippet: Q1 2024 Segment Breakdown.
+- Data: 
+  * AWS Sales: $25.04B (+17.3% YoY); Op Margin: 37.6%
+  * International Op Income: $944M (Reversal of loss)
+  * North America Op Income: $4.98B
+
+**Source 3: Amazon Q2 2024 Earnings Results**
+- URL: (Live Finance Research Search / Yahoo Finance)
+- Key Snippet: Q2 2024 Segment Breakdown.
+- Data:
+  * AWS Sales: $26.28B (+18.7% YoY); Op Margin: 35.4%
+  * North America Sales: $90.03B (+9.1% YoY)
+  * International Op Income: $273M
+
+**Key Metrics Comparison Table (Calculated from Sources)**
+| Segment | 2022 Margin | 2023 Margin | Q1 2024 Margin | Q2 2024 Margin |
+|---|---|---|---|---|
+| North America | -0.9% | 4.2% | 5.8% | 5.6% |
+| International | -6.6% | -2.0% | 2.9% | 0.9% |
+| AWS | 28.5% | 27.1% | 37.6% | 35.4% |
